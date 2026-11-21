@@ -97,6 +97,13 @@ class ErrorScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (type == ErrorType.connectionError) {
+      return ScanErrorPage.connection(
+        onAction: () => _handleRetry(context),
+        onBack: () => Navigator.of(context).pop(),
+      );
+    }
+
     if (type == ErrorType.imageBlurry) {
       final (title, message, icon) = lowImageQualityError;
       return ScanErrorPage(

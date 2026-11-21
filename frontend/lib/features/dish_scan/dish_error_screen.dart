@@ -26,6 +26,23 @@ class DishErrorScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (failure == DishScanFailure.connection) {
+      return ScanErrorPage.connection(
+        onAction: () => Navigator.of(context).pushReplacement(
+          MaterialPageRoute<void>(
+            builder: (_) => DishScanningScreen(
+              imageBytes: imageBytes,
+              userAllergens: userAllergens,
+              scanner: scanner,
+              preview: preview,
+            ),
+          ),
+        ),
+        onBack: () => returnToScanHome(context),
+        notice: DishPreviewNotice(preview: preview),
+      );
+    }
+
     final (title, message, icon) = switch (failure) {
       DishScanFailure.lowQuality => lowImageQualityError,
       DishScanFailure.notSingleDish => (
