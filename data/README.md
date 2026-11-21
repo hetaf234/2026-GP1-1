@@ -31,7 +31,7 @@ These inputs are recipe possibilities, not proof of ingredients in a particular 
 ## Approved hashes
 
 ```text
-Ingredients: e93333fd351837902a476891df262634641a5733eae4f680e894525b963c32f5
+Ingredients: 0ed979273a2aa85854e80f60c3173a1bd628614d07e2a74a35ed7e2212584040
 Display map: ce5b003edf76403d17494d5dfa3811c7bce3c93fa5ca47445136ed449a1c7606
 ```
 

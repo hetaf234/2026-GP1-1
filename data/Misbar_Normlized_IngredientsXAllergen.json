@@ -7,6 +7,11 @@
     {
       "dishName": "apple_pie",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -180,6 +185,11 @@
     {
       "dishName": "baby_back_ribs",
       "recipeCount": 48,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -479,6 +489,11 @@
     {
       "dishName": "baklava",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond",
@@ -663,6 +678,11 @@
     {
       "dishName": "beef_carpaccio",
       "recipeCount": 15,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Beef",
@@ -857,6 +877,11 @@
     {
       "dishName": "beef_tartare",
       "recipeCount": 15,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Beef",
@@ -1106,6 +1131,11 @@
     {
       "dishName": "beet_salad",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Syrup",
@@ -1377,6 +1407,11 @@
     {
       "dishName": "beignets",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Yeast",
@@ -1536,6 +1571,11 @@
     {
       "dishName": "bibimbap",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Syrup",
@@ -1929,6 +1969,11 @@
     {
       "dishName": "bread_pudding",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Milk",
@@ -2183,6 +2228,11 @@
     {
       "dishName": "breakfast_burrito",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Milk",
@@ -2396,6 +2446,11 @@
     {
       "dishName": "bruschetta",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Arugula",
@@ -2551,6 +2606,11 @@
     {
       "dishName": "caesar_salad",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Anchovy",
@@ -2898,6 +2958,11 @@
     {
       "dishName": "cannoli",
       "recipeCount": 47,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -3214,6 +3279,11 @@
     {
       "dishName": "caprese_salad",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Syrup",
@@ -3400,6 +3470,11 @@
     {
       "dishName": "carrot_cake",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Syrup",
@@ -3575,6 +3650,11 @@
     {
       "dishName": "ceviche",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Tuna",
@@ -3833,6 +3913,11 @@
     {
       "dishName": "cheese_plate",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Cheese",
@@ -4366,6 +4451,11 @@
     {
       "dishName": "cheesecake",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond extract",
@@ -4625,6 +4715,11 @@
     {
       "dishName": "chicken_curry",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -5040,6 +5135,11 @@
     {
       "dishName": "chicken_quesadilla",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Chili pepper",
@@ -5337,6 +5437,11 @@
     {
       "dishName": "chicken_wings",
       "recipeCount": 48,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -5636,6 +5741,11 @@
     {
       "dishName": "chocolate_cake",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -5921,6 +6031,11 @@
     {
       "dishName": "chocolate_mousse",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -6063,6 +6178,11 @@
     {
       "dishName": "churros",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -6232,6 +6352,11 @@
     {
       "dishName": "clam_chowder",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Milk",
@@ -6506,6 +6631,11 @@
     {
       "dishName": "club_sandwich",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Yogurt",
@@ -6840,6 +6970,11 @@
     {
       "dishName": "crab_cakes",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -7191,6 +7326,11 @@
     {
       "dishName": "creme_brulee",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Thickener",
@@ -7362,6 +7502,11 @@
     {
       "dishName": "croque_madame",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Milk",
@@ -7591,6 +7736,11 @@
     {
       "dishName": "deviled_eggs",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Apple cider vinegar",
@@ -7852,6 +8002,11 @@
     {
       "dishName": "donuts",
       "recipeCount": 48,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Yeast",
@@ -8121,6 +8276,12 @@
     {
       "dishName": "dumplings",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=78"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -8588,6 +8749,11 @@
     {
       "dishName": "edamame",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Avocado",
@@ -8885,6 +9051,11 @@
     {
       "dishName": "eggs_benedict",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Sausage",
@@ -9171,6 +9342,11 @@
     {
       "dishName": "escargots",
       "recipeCount": 26,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Yeast",
@@ -9448,6 +9624,11 @@
     {
       "dishName": "falafel",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Syrup",
@@ -9791,6 +9972,11 @@
     {
       "dishName": "filet_mignon",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -10029,6 +10215,11 @@
     {
       "dishName": "fish_and_chips",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Syrup",
@@ -10401,6 +10592,11 @@
     {
       "dishName": "foie_gras",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Wine vinegar",
@@ -11016,6 +11212,11 @@
     {
       "dishName": "french_fries",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -11035,7 +11236,6 @@
           "name": "Basil",
           "allergens": []
         },
-
         {
           "name": "Olive",
           "allergens": []
@@ -11330,6 +11530,11 @@
     {
       "dishName": "french_onion_soup",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -11512,6 +11717,11 @@
     {
       "dishName": "french_toast",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Milk",
@@ -11704,6 +11914,11 @@
     {
       "dishName": "fried_calamari",
       "recipeCount": 34,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Yeast",
@@ -12120,6 +12335,11 @@
     {
       "dishName": "fried_rice",
       "recipeCount": 48,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Fish sauce",
@@ -12418,6 +12638,11 @@
     {
       "dishName": "frozen_yogurt",
       "recipeCount": 48,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Yogurt",
@@ -12638,6 +12863,11 @@
     {
       "dishName": "garlic_bread",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Yeast",
@@ -12844,6 +13074,11 @@
     {
       "dishName": "gnocchi",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -13185,6 +13420,11 @@
     {
       "dishName": "greek_salad",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Apple cider vinegar",
@@ -13394,6 +13634,11 @@
     {
       "dishName": "grilled_cheese_sandwich",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Cheese",
@@ -13733,6 +13978,11 @@
     {
       "dishName": "grilled_salmon",
       "recipeCount": 48,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Chili pepper",
@@ -14052,6 +14302,11 @@
     {
       "dishName": "guacamole",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Chili pepper",
@@ -14166,6 +14421,11 @@
     {
       "dishName": "gyoza",
       "recipeCount": 46,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Syrup",
@@ -14537,6 +14797,11 @@
     {
       "dishName": "hamburger",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Avocado",
@@ -14856,6 +15121,11 @@
     {
       "dishName": "hot_and_sour_soup",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Apple cider vinegar",
@@ -15147,6 +15417,11 @@
     {
       "dishName": "hot_dog",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Yeast",
@@ -15579,6 +15854,11 @@
     {
       "dishName": "huevos_rancheros",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Chili pepper",
@@ -15861,6 +16141,11 @@
     {
       "dishName": "hummus",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Avocado",
@@ -16100,6 +16385,11 @@
     {
       "dishName": "lasagna",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Cream",
@@ -16325,6 +16615,11 @@
     {
       "dishName": "lobster_bisque",
       "recipeCount": 47,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -16721,6 +17016,11 @@
     {
       "dishName": "lobster_roll_sandwich",
       "recipeCount": 26,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Anchovy",
@@ -16991,6 +17291,11 @@
     {
       "dishName": "macaroni_and_cheese",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -17240,6 +17545,11 @@
     {
       "dishName": "macarons",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond",
@@ -17429,6 +17739,11 @@
     {
       "dishName": "miso_soup",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Mixed leafy greens",
@@ -17631,6 +17946,11 @@
     {
       "dishName": "mussels",
       "recipeCount": 47,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Apple",
@@ -17947,6 +18267,11 @@
     {
       "dishName": "nachos",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -18252,6 +18577,11 @@
     {
       "dishName": "omelette",
       "recipeCount": 48,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -18538,6 +18868,11 @@
     {
       "dishName": "onion_rings",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Beer",
@@ -18805,6 +19140,11 @@
     {
       "dishName": "oysters",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -19192,6 +19532,11 @@
     {
       "dishName": "pad_thai",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Chili pepper",
@@ -19517,6 +19862,11 @@
     {
       "dishName": "paella",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Rice",
@@ -19850,6 +20200,11 @@
     {
       "dishName": "pancakes",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Milk",
@@ -20130,6 +20485,11 @@
     {
       "dishName": "panna_cotta",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Thickener",
@@ -20429,6 +20789,11 @@
     {
       "dishName": "peking_duck",
       "recipeCount": 36,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -20902,6 +21267,11 @@
     {
       "dishName": "pho",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -21318,6 +21688,11 @@
     {
       "dishName": "pizza",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Cream",
@@ -21471,12 +21846,10 @@
           "name": "Ham",
           "allergens": []
         },
-        
         {
           "name": "Cornmeal",
           "allergens": []
         },
-        
         {
           "name": "Pineapple",
           "allergens": []
@@ -21503,7 +21876,6 @@
           "name": "Chives",
           "allergens": []
         },
-        
         {
           "name": "Garlic",
           "allergens": []
@@ -21520,7 +21892,6 @@
           "name": "Cinnamon",
           "allergens": []
         },
-        
         {
           "name": "Sausage",
           "allergens": [
@@ -21646,6 +22017,11 @@
     {
       "dishName": "pork_chop",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Apple",
@@ -22034,6 +22410,11 @@
     {
       "dishName": "poutine",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -22433,6 +22814,11 @@
     {
       "dishName": "prime_rib",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Pork",
@@ -22645,6 +23031,11 @@
     {
       "dishName": "pulled_pork_sandwich",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Cheese",
@@ -22946,6 +23337,11 @@
     {
       "dishName": "ramen",
       "recipeCount": 48,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Syrup",
@@ -23416,6 +23812,11 @@
     {
       "dishName": "ravioli",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Cream",
@@ -23680,6 +24081,11 @@
     {
       "dishName": "red_velvet_cake",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -23866,6 +24272,11 @@
     {
       "dishName": "risotto",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Rice",
@@ -24156,6 +24567,11 @@
     {
       "dishName": "samosa",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -24518,6 +24934,11 @@
     {
       "dishName": "sashimi",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Rice",
@@ -24784,6 +25205,11 @@
     {
       "dishName": "scallops",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -25101,6 +25527,11 @@
     {
       "dishName": "seaweed_salad",
       "recipeCount": 48,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Syrup",
@@ -25523,6 +25954,11 @@
     {
       "dishName": "shrimp_and_grits",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -25843,6 +26279,11 @@
     {
       "dishName": "spaghetti_bolognese",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Milk",
@@ -26174,6 +26615,11 @@
     {
       "dishName": "spaghetti_carbonara",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Artichoke",
@@ -26360,6 +26806,11 @@
     {
       "dishName": "spring_rolls",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -26835,6 +27286,11 @@
     {
       "dishName": "steak",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -27206,6 +27662,11 @@
     {
       "dishName": "strawberry_shortcake",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -27409,6 +27870,11 @@
     {
       "dishName": "sushi",
       "recipeCount": 48,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Tofu",
@@ -27787,6 +28253,16 @@
     {
       "dishName": "takoyaki",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Food Network Kitchen",
+          "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/takoyaki-12358756"
+        },
+        {
+          "name": "Just One Cookbook",
+          "url": "https://www.justonecookbook.com/takoyaki-recipe/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -27980,6 +28456,11 @@
     {
       "dishName": "tiramisu",
       "recipeCount": 49,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond extract",
@@ -28134,6 +28615,11 @@
     {
       "dishName": "tuna_tartare",
       "recipeCount": 38,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Tuna",
@@ -28487,6 +28973,11 @@
     {
       "dishName": "waffles",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Milk",
@@ -28762,6 +29253,11 @@
     {
       "dishName": "cup_cakes",
       "recipeCount": 50,
+      "source": [
+        {
+          "name": "Recipes5K"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond extract",
@@ -29014,6 +29510,48 @@
     {
       "dishName": "areeka",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%83%D8%A9_773"
+        },
+        {
+          "name": "Just Food",
+          "url": "https://www.justfood.tv/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/25532/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%83%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9"
+        },
+        {
+          "name": "Mawdoo3",
+          "url": "https://mawdoo3.com/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%83%D8%A9"
+        },
+        {
+          "name": "Sayidaty Kitchen",
+          "url": "https://kitchen.sayidaty.net/node/36122/%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%83%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA/%D9%88%D8%B5%D9%81%D8%A7%D8%AA"
+        },
+        {
+          "name": "National Dish Recipes",
+          "url": "https://nationaldishrecipes.com/national-dish-saudi-arabia-areeka-recipe/"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=208"
+        },
+        {
+          "name": "Wasafatic",
+          "url": "https://wasafatic.com/%D9%85%D8%B7%D8%A8%D8%AE-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D8%AF%D9%8A%D8%A9/"
+        },
+        {
+          "name": "Baku Kitchen",
+          "url": "https://bakukitchen.com/areeka/"
+        },
+        {
+          "name": "FoodieAtlas",
+          "url": "https://foodieatlas.com/saudi-arabia/areekah/"
+        },
+        {
+          "name": "Al Watan Saudi Arabia",
+          "url": "https://www.alwatan.com.sa/article/231232"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond",
@@ -29124,6 +29662,48 @@
     {
       "dishName": "Kibbeh",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "The Mediterranean Dish",
+          "url": "https://www.themediterraneandish.com/kibbeh-recipe/"
+        },
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D9%83%D8%A8%D8%A9-%D9%85%D9%82%D9%84%D9%8A%D8%A9_368"
+        },
+        {
+          "name": "Mawdoo3",
+          "url": "https://mawdoo3.com/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%B9%D9%85%D9%84_%D8%A7%D9%84%D9%83%D8%A8%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%81%D8%B1%D9%86"
+        },
+        {
+          "name": "Lebanese Army",
+          "url": "https://www.lebarmy.gov.lb/ar/content/%D9%83%D8%A8%D9%91%D8%A9-%D8%A8%D9%84%D8%A8%D9%86%D9%8A%D9%91%D8%A9"
+        },
+        {
+          "name": "Epicurious",
+          "url": "https://www.epicurious.com/recipes/food/views/kibbeh-378041"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/baked-kibbeh/"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/kibbeh-nayyeh/"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/kibbeh-in-yogurt-sauce/"
+        },
+        {
+          "name": "Zaatar and Zaytoun",
+          "url": "https://zaatarandzaytoun.com/kibbeh-labanieh/"
+        },
+        {
+          "name": "Zaatar and Zaytoun",
+          "url": "https://zaatarandzaytoun.com/kibbeh-nayeh/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -29236,6 +29816,44 @@
     {
       "dishName": "Kunafa",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Arabian Recipe",
+          "url": "https://www.arabianrecipe.com/nabulsi-kunafa/"
+        },
+        {
+          "name": "Al Ain",
+          "url": "https://al-ain.com/article/kunafa-nabulsi-recipe"
+        },
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D9%83%D9%86%D8%A7%D9%81%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9_601"
+        },
+        {
+          "name": "Just Food",
+          "url": "https://www.justfood.tv/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/7059/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D9%83%D9%86%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%A8%D9%84%D8%B3%D9%8A%D8%A9"
+        },
+        {
+          "name": "Arla Pro MENA",
+          "url": "https://www.arlapro.com/ar/recipes/cheese-kunafa/"
+        },
+        {
+          "name": "Hungry Paprikas",
+          "url": "https://www.hungrypaprikas.com/kunafa/"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/knafeh/"
+        },
+        {
+          "name": "Cleobuttera",
+          "url": "https://cleobuttera.com/middle-eastern/ricotta-cheese-kunafa/"
+        },
+        {
+          "name": "Cleobuttera",
+          "url": "https://cleobuttera.com/middle-eastern/knafeh-naameh/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Cheese",
@@ -29360,6 +29978,48 @@
     {
       "dishName": "Mandi",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Lurpak",
+          "url": "https://www.lurpak.com/ar/recipes/chicken-mandi/"
+        },
+        {
+          "name": "Supermama",
+          "url": "https://www.supermama.me/posts/%D9%85%D9%86%D8%AF%D9%8A-%D8%AF%D8%AC%D8%A7%D8%AC"
+        },
+        {
+          "name": "Arabian Recipe",
+          "url": "https://www.arabianrecipe.com/mandi/"
+        },
+        {
+          "name": "Al Bilad",
+          "url": "https://albiladdaily.com/2025/01/24/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%B9%D9%85%D9%84-%D9%85%D9%86%D8%AF%D9%8A-%D8%A7%D9%84%D8%AF%D8%AC%D8%A7%D8%AC-%D8%A8%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9/"
+        },
+        {
+          "name": "Sayidaty Kitchen",
+          "url": "https://kitchen.sayidaty.net/node/38456/%D9%85%D9%86%D8%AF%D9%8A-%D8%A7%D9%84%D8%AF%D8%AC%D8%A7%D8%AC-%D8%A8%D8%A7%D9%84%D9%81%D8%B1%D9%86/%D9%88%D8%B5%D9%81%D8%A7%D8%AA-%D8%B7%D8%A8%D8%AE/%D9%88%D8%B5%D9%81%D8%A7%D8%AA-%D8%B1%D9%85%D8%B6%D8%A7%D9%86%D9%8A%D8%A9"
+        },
+        {
+          "name": "Vetogate",
+          "url": "https://www.vetogate.com/5655996"
+        },
+        {
+          "name": "Amira's Pantry",
+          "url": "https://amiraspantry.com/mandi-recipe/"
+        },
+        {
+          "name": "Hungry Paprikas",
+          "url": "https://www.hungrypaprikas.com/chicken-mandi-yemeni-chicken-rice/"
+        },
+        {
+          "name": "FalasteeniFoodie",
+          "url": "https://falasteenifoodie.com/yemeni-chicken-mandi/"
+        },
+        {
+          "name": "Hungry Paprikas",
+          "url": "https://www.hungrypaprikas.com/lamb-mandi/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond",
@@ -29547,6 +30207,52 @@
     {
       "dishName": "Mansaf",
       "recipeCount": 11,
+      "source": [
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D8%A7%D9%84%D9%85%D9%86%D8%B3%D9%81_9"
+        },
+        {
+          "name": "Arabian Recipe",
+          "url": "https://www.arabianrecipe.com/mansaf/"
+        },
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/fnk/recipes/mansaf-8100201"
+        },
+        {
+          "name": "Suhtayn",
+          "url": "https://suhtayn.com/en/dish/mansaf/jo"
+        },
+        {
+          "name": "Ana Hawa",
+          "url": "https://www.anahwa.com/369860"
+        },
+        {
+          "name": "GPS Arab",
+          "url": "https://gpsarab.com/shop11/ar/content/265-jordanian-mansaf-recipe"
+        },
+        {
+          "name": "Amira's Pantry",
+          "url": "https://amiraspantry.com/mansaf-recipe/"
+        },
+        {
+          "name": "Chef Tariq",
+          "url": "https://www.cheftariq.com/recipe/mansaf/"
+        },
+        {
+          "name": "FalasteeniFoodie",
+          "url": "https://falasteenifoodie.com/authentic-mansaf/"
+        },
+        {
+          "name": "EEINA",
+          "url": "https://eeina.com/en/recipes/mansaf-light.html"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=188"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -29717,6 +30423,48 @@
     {
       "dishName": "Qatayef",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "King Arthur Baking",
+          "url": "https://www.kingarthurbaking.com/recipes/qatayef-sweet-filled-semolina-pancakes-recipe"
+        },
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D9%8A%D9%81_15"
+        },
+        {
+          "name": "Epicurious",
+          "url": "https://www.epicurious.com/recipes/food/views/qatayef-366170"
+        },
+        {
+          "name": "Nestlé Desserts Arabia",
+          "url": "https://www.nestledessertsarabia.com/ramadan-recipes/qatayef-with-cream-recipe"
+        },
+        {
+          "name": "TasteAtlas",
+          "url": "https://www.tasteatlas.com/qatayef/recipe"
+        },
+        {
+          "name": "Moulinex",
+          "url": "https://www.moulinex-me.com/en/recipe/Qatayef/r/124102"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/atayef/"
+        },
+        {
+          "name": "Noor Kitchen",
+          "url": "https://noor-kitchen.com/en/recipes/homemade-qatayef"
+        },
+        {
+          "name": "Tefal",
+          "url": "https://www.tefal-me.com/en/recipe/Quick-and-Easy-Qatayef-Recipe/r/260176"
+        },
+        {
+          "name": "Chef Omar",
+          "url": "https://chef-omar.com/blog/post/Qatayef_with_cream/pdf/25/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond",
@@ -29874,6 +30622,48 @@
     {
       "dishName": "Shawarma",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/recipes/chicken-shawarma-24877422"
+        },
+        {
+          "name": "American Heart Association",
+          "url": "https://recipes.heart.org/en/recipes/chicken-shawarma"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/chicken-shawarma/"
+        },
+        {
+          "name": "The Kitchn",
+          "url": "https://www.thekitchn.com/chicken-shawarma-267380"
+        },
+        {
+          "name": "SBS Food",
+          "url": "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/chicken-shawarma/ik9l2ymgi"
+        },
+        {
+          "name": "Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/bbq-tandoori-chicken-shawarma"
+        },
+        {
+          "name": "RecipeTin Eats",
+          "url": "https://www.recipetineats.com/chicken-sharwama-middle-eastern/"
+        },
+        {
+          "name": "The Mediterranean Dish",
+          "url": "https://www.themediterraneandish.com/chicken-shawarma-recipe/"
+        },
+        {
+          "name": "FalasteeniFoodie",
+          "url": "https://falasteenifoodie.com/tender-middle-eastern-style-beef-shawarma/"
+        },
+        {
+          "name": "The Mediterranean Dish",
+          "url": "https://www.themediterraneandish.com/grilled-chicken-shawarma/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -30084,6 +30874,44 @@
     {
       "dishName": "Shishabark",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/fnk/recipes/shish-barak-8305793"
+        },
+        {
+          "name": "Epicurious",
+          "url": "https://www.epicurious.com/recipes/food/views/-new-style-shish-barak-373126"
+        },
+        {
+          "name": "Eat Palestine",
+          "url": "https://eatpalestine.com/recipes/shish_barak/"
+        },
+        {
+          "name": "Hadia's Lebanese Cuisine",
+          "url": "https://hadiaslebanesecuisine.com/blog/authentic-shish-barak-recipe/"
+        },
+        {
+          "name": "Lazzizz",
+          "url": "https://www.lazzizz.com/recipes/show/501"
+        },
+        {
+          "name": "Samsung Food - Lina Jay",
+          "url": "https://app.samsungfood.com/recipes/1075a459e64b28c4ef2af42470ff6287353"
+        },
+        {
+          "name": "Maureen Abood",
+          "url": "https://maureenabood.com/lebanese-shish-barak/"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/shish-barak/"
+        },
+        {
+          "name": "Soto3",
+          "url": "https://soto3.com/13037/%D8%B4%D9%8A%D8%B4-%D8%A8%D8%B1%D9%83/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Flour",
@@ -30250,6 +31078,52 @@
     {
       "dishName": "aseeda",
       "recipeCount": 11,
+      "source": [
+        {
+          "name": "مطبخ الخليج",
+          "url": "https://khaleejifood.com/recipes/aseeda/aseeda-bur"
+        },
+        {
+          "name": "Spin the Globe",
+          "url": "https://spintheglobeofficial.com/recipe/south-sudanese-aseeda"
+        },
+        {
+          "name": "FoodieAtlas",
+          "url": "https://foodieatlas.com/sudan/aseeda/"
+        },
+        {
+          "name": "Pulse Nigeria",
+          "url": "https://www.pulse.ng/articles/lifestyle/food-and-travel/sudanese-recipe-how-to-make-aseeda-2024080218052750727"
+        },
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D8%B9%D8%B5%D9%8A%D8%AF%D8%A9-%D9%8A%D9%85%D9%86%D9%8A%D8%A9_948"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=56"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=58"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=118"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=178"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=210"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=212"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Pepper",
@@ -30338,6 +31212,48 @@
     {
       "dishName": "baba-ghanoush",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Cleveland Clinic",
+          "url": "https://health.clevelandclinic.org/recipe-baba-ghanoush"
+        },
+        {
+          "name": "Simply Recipes",
+          "url": "https://www.simplyrecipes.com/recipes/eggplant_dip_baba_ganoush/"
+        },
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/fnk/recipes/baba-ghanoush-7151767"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/baba-ghanoush/"
+        },
+        {
+          "name": "Inspired Taste",
+          "url": "https://www.inspiredtaste.net/24825/baba-ganoush-recipe-roasted-eggplant-dip/"
+        },
+        {
+          "name": "Love and Lemons",
+          "url": "https://www.loveandlemons.com/baba-ganoush/"
+        },
+        {
+          "name": "The Mediterranean Dish",
+          "url": "https://www.themediterraneandish.com/baba-ganoush-recipe/"
+        },
+        {
+          "name": "Cookie and Kate",
+          "url": "https://cookieandkate.com/epic-baba-ganoush-recipe/"
+        },
+        {
+          "name": "Once Upon a Chef",
+          "url": "https://www.onceuponachef.com/recipes/baba-ganoush.html"
+        },
+        {
+          "name": "Downshiftology",
+          "url": "https://downshiftology.com/recipes/baba-ganoush/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Chili pepper",
@@ -30442,6 +31358,44 @@
     {
       "dishName": "briouat",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D8%A8%D8%B1%D9%8A%D9%88%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D9%84%D9%88%D8%B2_1043"
+        },
+        {
+          "name": "The Gastrographer",
+          "url": "https://thegastrographer.com/recipe/briouat-aux-noix"
+        },
+        {
+          "name": "FoodieAtlas",
+          "url": "https://foodieatlas.com/morocco/briouat/"
+        },
+        {
+          "name": "750g",
+          "url": "https://www.750g.com/briouat-r88110.htm"
+        },
+        {
+          "name": "Taste of Maroc",
+          "url": "https://tasteofmaroc.com/almond-briouat-recipe/"
+        },
+        {
+          "name": "EEINA",
+          "url": "https://eeina.com/recipes/briwat-almond-moroccan.html"
+        },
+        {
+          "name": "MarocMama",
+          "url": "https://marocmama.com/cheese-briouats/"
+        },
+        {
+          "name": "Zaffaron",
+          "url": "https://zaffaron.com/recipe/moroccan-chicken-briouat"
+        },
+        {
+          "name": "Marrakech Riad",
+          "url": "https://www.marrakech-riad.co.uk/wp-content/uploads/2019/06/BRIOUATES-Recipe-Card.pdf"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond",
@@ -30633,6 +31587,48 @@
     {
       "dishName": "dajaj-mashwi",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D8%B5%D8%AF%D9%88%D8%B1-%D8%AF%D8%AC%D8%A7%D8%AC-%D9%85%D8%B4%D9%88%D9%8A%D8%A9_779"
+        },
+        {
+          "name": "Atyabakle",
+          "url": "https://www.atyabakle.com/recipes/chicken/260-roasted-chicken-with-potatoes.html"
+        },
+        {
+          "name": "Fakieh Farms",
+          "url": "https://fakiehfarms.com/ar/blog/recipe/%D8%AF%D8%AC%D8%A7%D8%AC-%D9%85%D8%B4%D9%88%D9%8A/"
+        },
+        {
+          "name": "Recipes Are Simple",
+          "url": "https://www.recipesaresimple.com/arabian-grilled-chicken-recipe-djaj-mashwi-al-faham-djaj/"
+        },
+        {
+          "name": "Paul De Lancey's Blog",
+          "url": "https://pauldelancey.com/2022/05/25/dajaj-mashwi-grilled-chicken-from-saudi-arabia/"
+        },
+        {
+          "name": "Mama's Lebanese Kitchen",
+          "url": "https://mamaslebanesekitchen.com/poultry/lebanese-grilled-chicken-recipe-djej-mishwe/"
+        },
+        {
+          "name": "My Art of Cooking",
+          "url": "https://myartofcookingandbaking.wordpress.com/2015/08/06/dajaj-mashwi-arabian-grilled-chicken/"
+        },
+        {
+          "name": "National Dish Recipes",
+          "url": "https://nationaldishrecipes.com/national-dish-saudi-arabia-dajaj-mashwi-recipe/"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/grilled-lemon-chicken/"
+        },
+        {
+          "name": "Food.com",
+          "url": "https://www.food.com/recipe/saudi-chicken-stuffed-with-rice-meat-dajaj-mashwy-384628"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond",
@@ -30805,6 +31801,48 @@
     {
       "dishName": "hasa-adas",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/red-lentil-coconut-soup/"
+        },
+        {
+          "name": "BBC Food",
+          "url": "https://git.macropus.org/bbc-food/www.bbc.co.uk/food/recipes/redlentilsoup_71472.html"
+        },
+        {
+          "name": "Good Food Middle East",
+          "url": "https://www.bbcgoodfoodme.com/recipes/winter-vegetable-lentil-soup/"
+        },
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/recipes/alton-brown/lentil-soup-recipe-1947017"
+        },
+        {
+          "name": "The Week",
+          "url": "https://theweek.com/culture-life/food-drink/addas-soup-lentil-soup-recipe"
+        },
+        {
+          "name": "Food.com",
+          "url": "https://www.food.com/recipe/arabic-lentil-soup-shorbat-addas-404461"
+        },
+        {
+          "name": "Food.com",
+          "url": "https://www.food.com/recipe/shorbat-adas-middle-eastern-lentil-soup-287666"
+        },
+        {
+          "name": "Zen and Zaatar",
+          "url": "https://zenandzaatar.com/arabic-lentil-soup/"
+        },
+        {
+          "name": "Good Food Middle East",
+          "url": "https://www.bbcgoodfoodme.com/recipes/20285-shorbat-addas-mild-lentil-soup/"
+        },
+        {
+          "name": "Fufu's Kitchen",
+          "url": "https://www.fufuskitchen.com/middle-eastern-lentil-soup/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -30950,6 +31988,48 @@
     {
       "dishName": "hininy",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "SaudiPedia",
+          "url": "https://saudipedia.com/%D8%A7%D9%84%D8%AD%D9%86%D9%8A%D9%86%D9%8A"
+        },
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D8%A7%D9%84%D8%AD%D9%86%D9%8A%D9%86%D9%8A_796"
+        },
+        {
+          "name": "Al Ain",
+          "url": "https://al-ain.com/article/preparation-al-hanini-dish-saudi"
+        },
+        {
+          "name": "Mawdoo3",
+          "url": "https://mawdoo3.com/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%B9%D9%85%D9%84_%D8%A7%D9%84%D8%AD%D9%86%D9%8A%D9%86%D9%8A"
+        },
+        {
+          "name": "Arabicook",
+          "url": "https://www.arabicook.com/2025/02/hanini-al-qassim-traditional-saudi.html"
+        },
+        {
+          "name": "Cookpad - العنود العمار",
+          "url": "https://cookpad.com/sa/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/3931892"
+        },
+        {
+          "name": "Hia Magazine",
+          "url": "https://www.hiamag.com/%D9%85%D8%B7%D8%A8%D8%AE/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA/446871-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%AD%D9%86%D9%8A%D9%86%D9%8A-%D9%88%D9%87%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B5%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+        },
+        {
+          "name": "FoodMap",
+          "url": "https://www.foodmap.in/saudi-arabia/hininy"
+        },
+        {
+          "name": "Dlwaqty",
+          "url": "https://dlwaqty.com/recipes/tryk-aaml-lhnyny-lksymy-lsryaa"
+        },
+        {
+          "name": "Hia Magazine",
+          "url": "https://www.hiamag.com/%D9%85%D8%B7%D8%A8%D8%AE/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA/881461-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%B9%D9%85%D9%84-%D8%AD%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D9%86%D9%8A%D9%86%D9%8A"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Baking powder",
@@ -31086,6 +32166,48 @@
     {
       "dishName": "arayes",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Delish",
+          "url": "https://www.delish.com/cooking/recipe-ideas/a71668009/arayes-recipe/"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/meat-stuffed-pitas/"
+        },
+        {
+          "name": "The Kitchn",
+          "url": "https://www.thekitchn.com/arayes-lebanese-stuffed-pita-recipe-23664768"
+        },
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/arayes-18722682"
+        },
+        {
+          "name": "Lee Kum Kee USA",
+          "url": "https://usa.lkk.com/en/recipes/arayes-recipe-for-lebanese-style-stuffed-pitas"
+        },
+        {
+          "name": "Food Network - Molly Yeh",
+          "url": "https://www.foodnetwork.com/recipes/arayes-meat-stuffed-pitas-with-yogurty-tahini-sauce-13259734"
+        },
+        {
+          "name": "Food Network - Aarti Sequeira",
+          "url": "https://www.foodnetwork.com/recipes/aarti-sequeira/lebanese-meat-stuffed-pitas-arayes-recipe-2012619"
+        },
+        {
+          "name": "Silk Road Recipes",
+          "url": "https://silkroadrecipes.com/arayes-lebanese-meat-stuffed-pitas/"
+        },
+        {
+          "name": "Little Spice Jar",
+          "url": "https://www.littlespicejar.com/lebanese-meat-stuffed-pitas-arayes/"
+        },
+        {
+          "name": "RecipeTin Eats",
+          "url": "https://www.recipetineats.com/arayes-lebanese-meat-stuffed-pita/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -31256,6 +32378,48 @@
     {
       "dishName": "ice_cream",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/homemade-vanilla-ice-cream-3363033"
+        },
+        {
+          "name": "King Arthur Baking",
+          "url": "https://www.kingarthurbaking.com/recipes/strawberry-ice-cream-recipe"
+        },
+        {
+          "name": "The Kitchn",
+          "url": "https://www.thekitchn.com/how-to-make-no-churn-ice-cream-cooking-lessons-from-the-kitchn-220413"
+        },
+        {
+          "name": "Bon Appétit",
+          "url": "https://www.bonappetit.com/recipe/lemon-ice-cream"
+        },
+        {
+          "name": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/chocolate-ice-cream"
+        },
+        {
+          "name": "King Arthur Baking",
+          "url": "https://www.kingarthurbaking.com/recipes/coffee-chocolate-chunk-ice-cream-recipe"
+        },
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/recipes/pistachio-ice-cream-3644593"
+        },
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/recipes/indian-ice-cream-with-pistachios-pista-kulfi-recipe-1942819"
+        },
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/recipes/mango-ice-cream-helado-de-mango-2040660"
+        },
+        {
+          "name": "King Arthur Baking",
+          "url": "https://www.kingarthurbaking.com/recipes/salted-caramel-ice-cream-recipe"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond extract",
@@ -31380,6 +32544,48 @@
     {
       "dishName": "kebab",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/doner-kebab"
+        },
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-shish-kebabs-8609342"
+        },
+        {
+          "name": "Good Food Middle East",
+          "url": "https://www.bbcgoodfoodme.com/recipes/adana-kebab/"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=60"
+        },
+        {
+          "name": "The Mediterranean Dish",
+          "url": "https://www.themediterraneandish.com/kofta-kebab-recipe/"
+        },
+        {
+          "name": "CookInsta",
+          "url": "https://cookinsta.com/recipe/%D8%B3%D8%A7%D9%86%D8%AF%D9%88%D8%AA%D8%B4-%D9%83%D8%A8%D8%A7%D8%A8-%D8%AA%D8%B1%D9%83%D9%8A"
+        },
+        {
+          "name": "Hungry Paprikas",
+          "url": "https://www.hungrypaprikas.com/authentic-iraqi-kabab/"
+        },
+        {
+          "name": "The Mediterranean Dish",
+          "url": "https://www.themediterraneandish.com/chicken-kofta-kebab/"
+        },
+        {
+          "name": "The Mediterranean Dish",
+          "url": "https://www.themediterraneandish.com/doner-kebab-recipe/"
+        },
+        {
+          "name": "Ireland Live",
+          "url": "https://www.ireland-live.ie/news/food---drink/2035783/madeeha-qureshis-saudi-lamb-kebabs-over-charcoal-recipe.html"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Chili pepper",
@@ -31622,6 +32828,48 @@
     {
       "dishName": "maamoul-saudi-arabia",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/maamoul-11388842"
+        },
+        {
+          "name": "King Arthur Baking",
+          "url": "https://www.kingarthurbaking.com/recipes/mahmoul-recipe"
+        },
+        {
+          "name": "The Mediterranean Dish - Maureen Abood",
+          "url": "https://www.themediterraneandish.com/maamoul-date-filled-cookies/"
+        },
+        {
+          "name": "Asif",
+          "url": "https://asif.org/en/recipes/maamul-cookies/"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=76"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/maamoul/"
+        },
+        {
+          "name": "Good Food Middle East",
+          "url": "https://www.bbcgoodfoodme.com/recipes/20306-ma-amoul-shortbread-cookies-filled-with-aromatic-nuts/"
+        },
+        {
+          "name": "Little Sunny Kitchen",
+          "url": "https://littlesunnykitchen.com/maamoul-cookies/"
+        },
+        {
+          "name": "Alphafoodie",
+          "url": "https://www.alphafoodie.com/maamoul-with-dates-or-nuts/"
+        },
+        {
+          "name": "Cookidoo Thermomix",
+          "url": "https://cookidoo.thermomix.com/recipes/recipe/en-us/r950921"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -31762,6 +33010,48 @@
     {
       "dishName": "masoub",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D8%A7%D9%84%D9%85%D8%B9%D8%B5%D9%88%D8%A8_772"
+        },
+        {
+          "name": "المطبخ الخليجي",
+          "url": "https://khaleejkitchen.com/h/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%B9%D9%85%D9%84-%D8%A3%D9%83%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%B5%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A"
+        },
+        {
+          "name": "Xawaash - Leila and Abdullahi",
+          "url": "https://xawaash.com/recipes/masoub/"
+        },
+        {
+          "name": "SBS Food",
+          "url": "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/yemeni-banana-bread-masoub/ashrwuax7"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=74"
+        },
+        {
+          "name": "Chef in Disguise",
+          "url": "https://chefindisguise.com/2016/06/27/masoub-yemeni-banana-bread-pudding/"
+        },
+        {
+          "name": "Baku Kitchen",
+          "url": "https://bakukitchen.com/masoub/"
+        },
+        {
+          "name": "Epicurious",
+          "url": "https://www.epicurious.com/recipes/food/views/masoub-banana-and-flatbread-pudding"
+        },
+        {
+          "name": "DishNomad",
+          "url": "https://dishnomad.com/recipe/masoub"
+        },
+        {
+          "name": "Suhtayn",
+          "url": "https://suhtayn.com/en/dish/masoub/ye"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Almond",
@@ -31894,6 +33184,56 @@
     {
       "dishName": "saleeg",
       "recipeCount": 12,
+      "source": [
+        {
+          "name": "Recipe Roots",
+          "url": "https://www.foodways.recipes/dishes/saudi/saleeg"
+        },
+        {
+          "name": "Intercontinental Chef",
+          "url": "https://www.intercontinentalchef.com/dishes/saleeg/"
+        },
+        {
+          "name": "Jashn Foods",
+          "url": "https://ksa.jashnfoods.com/blogs/recipe/how-to-prepare-saleeg-saudi-risotto"
+        },
+        {
+          "name": "المطبخ الخليجي",
+          "url": "https://khaleejkitchen.com/h/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%AA%D8%AD%D8%B6%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%82-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%B9%D9%84%D9%89-%D8%A3%D8%B5%D9%88%D9%84%D9%87"
+        },
+        {
+          "name": "DishNomad",
+          "url": "https://dishnomad.com/recipe/saleeg"
+        },
+        {
+          "name": "Hanakoleah",
+          "url": "https://hanakoleah.com/en/saudi-cuisine/saleeg-taifi-with-chicken"
+        },
+        {
+          "name": "WebTeb",
+          "url": "https://www.webteb.com/diet/recipes/%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%82_645"
+        },
+        {
+          "name": "Spin the Globe",
+          "url": "https://spintheglobeofficial.com/recipe/saudi-saleeg-creamy-rice-with-chicken"
+        },
+        {
+          "name": "Suhtayn",
+          "url": "https://suhtayn.com/en/dish/saleeg/sa"
+        },
+        {
+          "name": "MealPlanMe",
+          "url": "https://www.mealplanme.com/recipes/saleeg-saudi-rice-with-chicken"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=50"
+        },
+        {
+          "name": "Saudi Food and Drug Authority - Saudi Food Composition Tables",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2026-04/SFCT-E.pdf#page=52"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Seasoning",
@@ -32033,6 +33373,44 @@
     {
       "dishName": "shakshouka-egypt",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/shakshuka"
+        },
+        {
+          "name": "Serious Eats - J. Kenji López-Alt",
+          "url": "https://www.seriouseats.com/shakshuka-north-african-shirred-eggs-tomato-pepper-recipe"
+        },
+        {
+          "name": "مدوّنة البخاري",
+          "url": "https://albukhari.com/11956/"
+        },
+        {
+          "name": "Encyclopedia of Cooking",
+          "url": "https://www.encyclopediacooking.com/arabic/lesson-19293-1.html"
+        },
+        {
+          "name": "National Dish Recipes",
+          "url": "https://nationaldishrecipes.com/national-dish-egypt-shakshuka-recipe/"
+        },
+        {
+          "name": "Al Masry Al Youm",
+          "url": "https://www.almasryalyoum.com/news/details/4252396"
+        },
+        {
+          "name": "University of Nebraska-Lincoln Food",
+          "url": "https://food.unl.edu/recipe/shakshuka-toast/"
+        },
+        {
+          "name": "Health Canada",
+          "url": "https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/recipes/shakshouka-poached-eggs.html"
+        },
+        {
+          "name": "Scarf Gal Food",
+          "url": "https://scarfgalfood.com/2015/05/16/egyptian-recipe-shakshouka/"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Bell pepper",
@@ -32133,6 +33511,40 @@
     {
       "dishName": "tacos",
       "recipeCount": 10,
+      "source": [
+        {
+          "name": "Food Network",
+          "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/carne-asada-tacos-3757672"
+        },
+        {
+          "name": "BBC Good Food",
+          "url": "https://www.bbcgoodfood.com/recipes/pork-black-bean-tacos"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/tacos-recipe-soto-cookbook-plantas-41f24f4f3e88a2488664f2b13d33a4af"
+        },
+        {
+          "name": "Feel Good Foodie",
+          "url": "https://feelgoodfoodie.net/recipe/ground-beef-tacos-napa-cabbage-guacamole/"
+        },
+        {
+          "name": "Once Upon a Chef",
+          "url": "https://www.onceuponachef.com/recipes/beef-tacos.html"
+        },
+        {
+          "name": "Once Upon a Chef",
+          "url": "https://www.onceuponachef.com/recipes/chicken-tacos.html"
+        },
+        {
+          "name": "The Modern Proper",
+          "url": "https://themodernproper.com/roasted-cauliflower-tacos"
+        },
+        {
+          "name": "The Modern Proper",
+          "url": "https://themodernproper.com/breakfast-tacos"
+        }
+      ],
       "normalizedIngredients": [
         {
           "name": "Avocado",
