@@ -7,7 +7,7 @@ Use these guides for setup and the parts of the project that need additional con
 | [Developer setup](STUDENT_SETUP.md) | Tools, Firebase configuration, emulator execution, and tests |
 | [Backend connectivity](BACKEND_CONNECTIVITY.md) | Proxy/ADB setup and proposed wireless access |
 | [Runtime assembly](../deployment/README.md) | Private model image, container checks, and server entry point |
-| [Branches](COLLABORATION.md) | Current and earlier development branches |
+| [Branches](COLLABORATION.md) | Development branches, synchronization, and updates |
 | [CI/CD](CI_CD.md) | Disabled build/deployment plan |
 | [APK distribution](APP_DISTRIBUTION.md) | Signing and tester distribution plan |
 | [Repository access and runtime assets](PUBLIC_REPOSITORY_REVIEW.md) | External assets and publication settings |

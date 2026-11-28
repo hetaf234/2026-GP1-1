@@ -25,7 +25,7 @@ cd 2026-GP1-1
 git switch main
 ```
 
-Use `main` for current setup; earlier branches retain previous snapshots. See [COLLABORATION.md](COLLABORATION.md).
+Use `main` as the reference for setup. See [the branch guide](COLLABORATION.md) for the synchronized development branches and their history.
 
 ## Backend checks on Linux/WSL
 

@@ -2,13 +2,13 @@
 
 Use `main` for current project source and setup instructions.
 
-| Branch | Status at the 28 November 2026 review |
+| Branch | Purpose |
 |---|---|
 | `main` | Current source and documentation |
-| `fix/consistent-connection-error` | Changes already merged into `main` |
-| `prepare/misbar2-local-integration` | Changes represented in `main`, including equivalent commits with different hashes |
+| `fix/consistent-connection-error` | Connection-error development branch, synchronized with `main` |
+| `prepare/misbar2-local-integration` | Integration development branch, synchronized with `main` |
 
-Older branches retain earlier files and instructions. Do not use their documentation as the current setup guide.
+The development branches were synchronized on 28 November 2026 to share the current files and setup instructions. Their Git histories retain earlier work and may have different commit hashes. Use `main` as the reference when continuing development; later changes can make branches differ again.
 
 ## Getting updates
 
