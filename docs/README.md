@@ -27,7 +27,6 @@ python3.14 -m venv .venv
 python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu -r deployment/test-requirements.txt -c deployment/requirements.lock.txt
 python deployment/validate_data.py
 python deployment/secret_scan.py
-python deployment/validate_preparation.py
 python deployment/run_checks.py --backend
 ```
 
