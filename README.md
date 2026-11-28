@@ -29,7 +29,6 @@ The FastAPI backend performs analysis; Firebase Authentication manages sign-in, 
 | `data/` | Dish ingredients, allergens, and display names |
 | `deployment/` | Backend runtime and build tools |
 | `security_tests/` | Firestore Rules tests |
-| `.github/` | Pull-request template and disabled workflows |
 
 ## Technologies used
 

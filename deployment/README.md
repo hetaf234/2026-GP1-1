@@ -45,6 +45,6 @@ Live operation needs Firebase Admin, Vision, Sightengine, and Claude credentials
 
 ## Release status
 
-Deployment and APK distribution flags are false in `policy.json`; workflow templates are disabled. The publishing guard requires private repository visibility, and Android jobs still need Firebase client inputs. Resolve these before activation.
+No GitHub workflow templates are included. Deployment and APK distribution flags remain false in `policy.json`. The optional publishing scripts require separate configuration before use.
 
 For running the application through the existing cloud backend, use the [main README](../README.md#run-the-application).
