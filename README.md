@@ -36,9 +36,9 @@ The FastAPI backend performs analysis; Firebase Authentication manages sign-in, 
 ## Technologies used
 
 - **Mobile:** Dart with Flutter; Java for native Android capture integration.
-- **Backend and models:** Python, FastAPI, PyTorch, and Hugging Face Transformers.
-- **Authentication and storage:** Firebase Authentication and Cloud Firestore.
-- **Cloud and analysis services:** Google Cloud Run, Google Cloud Vision, Sightengine, and Claude.
+- **Backend and models:** Python and FastAPI provide the API; PyTorch and Hugging Face Transformers run the models.
+- **Authentication and storage:** Firebase Authentication manages sign-in; Cloud Firestore stores profiles and allergies.
+- **Cloud and analysis services:** Cloud Run hosts the backend; Google Cloud Vision reads label text, Sightengine checks image quality, and Claude analyzes dish ingredients.
 
 ## Requirements
 
@@ -68,7 +68,7 @@ Start an Android emulator and confirm the development environment with `flutter 
 gcloud run services proxy misbar-consolidated-test-20261101 --project=project-51f11627-cb56-4c1e-978 --region=us-central1 --port=8080
 ```
 
-In a second terminal, from the repository root:
+In a second terminal, from the repository root, install the Flutter dependencies and launch the emulator app:
 
 ```sh
 cd frontend
@@ -88,14 +88,14 @@ The preview uses fictional data. See [the setup guide](docs/STUDENT_SETUP.md) fo
 
 ## Tests
 
-From `frontend/`, after `flutter pub get`:
+From `frontend/`, after `flutter pub get`, check the code and run the Flutter tests:
 
 ```sh
 flutter analyze --no-pub
 flutter test --no-pub
 ```
 
-For backend tests, run from the repository root in Linux/WSL:
+For backend tests, create a Python environment, install dependencies, validate the data, and run the tests from the repository root in Linux/WSL:
 
 ```sh
 python3.14 -m venv .venv
@@ -106,9 +106,3 @@ python deployment/run_checks.py --backend
 ```
 
 These backend tests use mocks rather than live analysis services. See [the security test guide](security_tests/README.md) for Firestore emulator checks.
-
-## Documentation and contributions
-
-Keep the repository accessible to the supervisor and examination committee. Each member should document their real contributions through commits and reviewed pull requests using their correct Git identity; see [the collaboration guide](docs/COLLABORATION.md).
-
-GitHub Actions templates are currently disabled. Deployment and application distribution are documented in [the documentation index](docs/README.md). Keep server credentials, signing keys, and user records outside Git.
