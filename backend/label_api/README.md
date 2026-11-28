@@ -8,7 +8,6 @@ This FastAPI service manages profiles and saved allergies, and analyzes packaged
 - `app/`: authentication, request/response models, and services.
 - `allergen_matching_dataset_reviewed_rtl.csv`: ingredient-to-allergen matching data.
 - `test_*.py`: mocked regression tests.
-- `user_metadata_migration.py`: historical migration utility; not part of normal startup.
 
 ## Analysis flow
 
@@ -18,4 +17,4 @@ For label images, Sightengine checks quality, Google Cloud Vision extracts text,
 
 ## Setup and tests
 
-The unified backend is started through `deployment/serve.py`; see [the runtime guide](../../deployment/README.md). Do not run the migration utility as a setup step or test it against live user data.
+The unified backend is started through `deployment/serve.py`; see [the runtime guide](../../deployment/README.md).
