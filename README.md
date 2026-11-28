@@ -8,6 +8,10 @@ Misbar is a Flutter Android application that helps signed-in users identify pote
 
 The official project repository is [hetaf234/2026-GP1-1](https://github.com/hetaf234/2026-GP1-1). It must remain accessible to the project supervisor and examination committee.
 
+### Branches
+
+Use `main` for the current project source and setup instructions. The branches `fix/consistent-connection-error` and `prepare/misbar2-local-integration` retain earlier development work. Their changes are already represented in `main`, including equivalent commits with different hashes. Older branches still contain earlier documentation and files removed from `main`; they are not the current submission version.
+
 ## Team
 
 | Student | ID |
@@ -50,7 +54,7 @@ This repository must remain **Public** for the graduation-project committee. No 
 
 ## Required external configuration
 
-The repository contains the complete application source code but intentionally excludes credentials and large/private runtime artifacts:
+This repository includes the Flutter application, backend services, inference source, lightweight reference data, tests, and runtime assembly scripts. A clone alone cannot run the full analysis service: it also requires the following configuration and authorized runtime artifacts:
 
 - Firebase Android client files are local configuration. Obtain the approved files from the project owner and place them at `frontend/android/app/google-services.json` and `frontend/android/app/src/misbar2/google-services.json`. Do not substitute service-account credentials.
 - Live backend secrets for Firebase Admin, Google Cloud Vision, Sightengine, and Claude are supplied by the authorized server environment.
@@ -70,7 +74,11 @@ git clone https://github.com/hetaf234/2026-GP1-1.git
 git -c core.autocrlf=false clone https://github.com/hetaf234/2026-GP1-1.git
 ```
 
-From the repository root:
+Enter the cloned repository, then create the Python environment using the commands for your operating system:
+
+```sh
+cd 2026-GP1-1
+```
 
 ```sh
 # Linux/macOS
@@ -91,7 +99,9 @@ python deployment/secret_scan.py
 python deployment/run_checks.py --backend
 ```
 
-`deployment/run_checks.py` is intended for the Linux CI/runtime environment. Its strict socket guard conflicts with Python's local event-loop socket on Windows; use WSL/Linux for the complete backend suite.
+`deployment/run_checks.py` runs mocked backend and deployment tests; it does not start the analysis server. Its strict socket guard conflicts with Python's local event-loop socket on Windows; use WSL/Linux for the complete backend suite. The historical metadata-migration helper also uses Unix-specific filesystem operations. In a Windows checkout, use a short path for the Python environment to avoid long-path installation errors with PyTorch.
+
+For model-enabled container preparation and verification, see [deployment/README.md](deployment/README.md). This requires access to the approved private base image. Live analysis additionally requires the team's authorized server credentials and service access.
 
 ## Flutter checks and execution
 
@@ -119,3 +129,5 @@ The intended backend path is reviewed feature PR → protected main → GitHub o
 ## Contribution history
 
 Every team member should make reviewed commits from their own GitHub account on a feature branch and open a pull request. Do not rewrite author identities or create artificial history. See [the collaboration guide](docs/COLLABORATION.md) for the team workflow.
+
+The team list above identifies the project authors; it does not by itself demonstrate each member's contribution in Git history. Review the repository's commits and pull requests when checking the contribution-history requirement.
