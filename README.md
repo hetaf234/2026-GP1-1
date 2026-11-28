@@ -1,12 +1,32 @@
-# 2026-GP1-1 — Misbar 2
+# Misbar
 
 ## Purpose
 
-Misbar helps signed-in users review potential allergens in a dish or a packaged-food label. Results describe possible allergens and require user judgement before eating.
+Misbar is a Flutter Android application that helps signed-in users identify potential allergens in prepared dishes and packaged-food labels. It combines a FastAPI backend, Firebase Authentication and Firestore, local server-side models, and authorized external analysis services. Results describe possible allergens and always require user judgement before eating.
+
+## Repository
+
+The official project repository is [hetaf234/2026-GP1-1](https://github.com/hetaf234/2026-GP1-1). It must remain accessible to the project supervisor and examination committee.
+
+## Team
+
+| Student | ID |
+|---|---:|
+| Hetaf Almazroa | 445200317 |
+| Bodur Albarqi | 445201994 |
+| Joud BinFaris | 445201208 |
+| Deyma Alseghayir | 445201224 |
 
 ## Contents
 
-`frontend/` is the Flutter Android app. `backend/` contains the label API and frozen dish pipeline. `data/` contains the approved JSON files. `deployment/` contains reproducible container preparation and inactive release plans. `docs/` contains team guides. `.github/` contains inactive workflow templates. `security_tests/` tests the existing Firestore rules only against a local demo emulator.
+- `frontend/`: Flutter Android application, native Android capture code, and widget/unit tests.
+- `backend/label_api/`: FastAPI routes for profiles, saved allergies, OCR, label analysis, and personalized results.
+- `backend/dish_pipeline/`: prepared-dish classification, OOD detection, ingredient analysis, and model configuration.
+- `data/`: approved dish ingredient and display-name data with SHA-256 identities.
+- `deployment/`: reproducible runtime assembly, local checks, and disabled release tooling.
+- `security_tests/`: Firestore Rules tests against a local demo emulator.
+- `docs/`: setup, collaboration, connectivity, CI/CD, and release documentation.
+- `.github/`: pull-request guidance and inactive workflow templates.
 
 ## Important Files
 
@@ -14,7 +34,7 @@ Misbar helps signed-in users review potential allergens in a dish or a packaged-
 
 ## How It Works
 
-The Android app signs in with Firebase Authentication and sends a Firebase ID token to FastAPI. The backend reads saved allergies through Firebase Admin SDK. Dish and label processing support SSE; legacy JSON remains supported. The backend is currently IAM-private, so development uses a local Cloud Run Proxy. Model weights and the mandatory human-review registry stay in the digest-pinned private base image, outside Git.
+The Android app signs in with Firebase Authentication and sends the image and Firebase ID token to FastAPI. The backend verifies the token, reads the user's saved allergies from Firestore, and runs either the dish or label workflow. Dish and label processing support Server-Sent Events (SSE), while the existing JSON responses remain supported. The backend is IAM-private, so authorized development access uses a local Cloud Run proxy. Large model weights and the mandatory human-review registry remain in the digest-pinned private runtime image and are not stored in Git.
 
 ## When to Modify
 
@@ -22,32 +42,80 @@ Edit screens/services under frontend for UI or client behavior, label API module
 
 ## Dependencies
 
-Flutter 3.47.5 / Dart 3.13.4, Android SDK/JDK 21, Python 3.14, Firebase project `misbar-ebea2`, and Cloud Run project `project-51f11627-cb56-4c1e-978`. Full image builds also require access to the pinned private Artifact Registry base.
+Flutter 3.47.5, Dart 3.13.4, Android Studio/Android SDK, JDK 21, Python 3.14, and Git are required for the complete development workflow. Backend tests install from `deployment/test-requirements.txt` under `deployment/requirements.lock.txt`. A full model-enabled backend build additionally requires authorized access to the pinned private Artifact Registry base.
 
 ## Important Notes
 
-**Preparation only.** This repository must remain **Public** for the graduation-project committee. No workflow is active: template names end in `.yml.disabled`, and cloud release flags are false. The disabled publishing guards and IAM proposal still contain an earlier private-repository requirement; they must be reviewed for this public repository before any future activation. Do not change visibility to satisfy those guards. No credentials, signing key, user backup or model weights belong in Git. App Distribution does not establish USB-free API connectivity. See [the public publication review](docs/PUBLIC_REPOSITORY_REVIEW.md).
+This repository must remain **Public** for the graduation-project committee. No GitHub Actions workflow is currently active: template names end in `.yml.disabled`, and all cloud release flags are false. The disabled publishing guards still require review before any future activation. Credentials, signing keys, user backups, private human-review records, and model weights must never be committed. See [the public repository review](docs/PUBLIC_REPOSITORY_REVIEW.md).
 
-## Local setup and tests
+## Required external configuration
 
-Read [the student setup guide](docs/STUDENT_SETUP.md) first. Clone only `https://github.com/hetaf234/2026-GP1-1.git`.
+The repository contains the complete application source code but intentionally excludes credentials and large/private runtime artifacts:
+
+- Firebase Android client files are local configuration. Obtain the approved files from the project owner and place them at `frontend/android/app/google-services.json` and `frontend/android/app/src/misbar2/google-services.json`. Do not substitute service-account credentials.
+- Live backend secrets for Firebase Admin, Google Cloud Vision, Sightengine, and Claude are supplied by the authorized server environment.
+- Dish and label model weights are supplied by the pinned private runtime image. The source code, model configuration, data identities, and runtime assembly scripts are included here.
+
+The offline Flutter preview and mocked tests do not require live cloud credentials or paid provider calls.
+
+## Clone and backend checks
+
+Read [the student setup guide](docs/STUDENT_SETUP.md) first. On Windows, preserve the approved dataset bytes by disabling automatic line-ending conversion for this clone:
 
 ```sh
+# Linux/macOS
+git clone https://github.com/hetaf234/2026-GP1-1.git
+
+# Windows PowerShell
+git -c core.autocrlf=false clone https://github.com/hetaf234/2026-GP1-1.git
+```
+
+From the repository root:
+
+```sh
+# Linux/macOS
 python3.14 -m venv .venv
 . .venv/bin/activate
+
+# Windows PowerShell
+py -3.14 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+Then install and run the credential-free checks:
+
+```sh
 python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu -r deployment/test-requirements.txt -c deployment/requirements.lock.txt
-python deployment/run_checks.py --backend
+python deployment/validate_data.py
 python deployment/secret_scan.py
+python deployment/run_checks.py --backend
+```
+
+`deployment/run_checks.py` is intended for the Linux CI/runtime environment. Its strict socket guard conflicts with Python's local event-loop socket on Windows; use WSL/Linux for the complete backend suite.
+
+## Flutter checks and execution
+
+```sh
 cd frontend
 flutter pub get
 flutter analyze --no-pub
 flutter test --no-pub
 ```
 
-For Android Emulator, start the authorized local proxy on the development computer and run the app with `--flavor misbar2 --dart-define=MISBAR_SECOND_COPY=true --dart-define=MISBAR_API_BASE_URL=http://10.0.2.2:8080`. This is an emulator-to-host connection, not a production mobile API address. See frontend/README.md for the full command.
+For a credential-free UI check, run the offline preview:
+
+```sh
+flutter run --target lib/main_dish_preview.dart --dart-define=MISBAR_DISH_PREVIEW=true --dart-define=MISBAR_API_BASE_URL=https://misbar-ui.invalid
+```
+
+For the Firebase-connected Android Emulator workflow, add the approved Firebase client file, start the authorized Cloud Run proxy, and use the exact command in [frontend/README.md](frontend/README.md). The emulator address `10.0.2.2` reaches the development computer; it is not a production API address.
 
 ## Architecture and release process
 
-`Flutter → Firebase ID token → FastAPI → saved user allergies + dish/label pipeline`.
+`Flutter → Firebase ID token → FastAPI → Firestore saved allergies → dish or label pipeline → personalized result`.
 
 The intended backend path is reviewed feature PR → protected main → GitHub orchestration → Cloud Build tests/build/model checks → private Artifact Registry → testing service image update. There is no second automatic Cloud Build trigger. Android tests/build, signing/upload, and tester delivery are separate jobs and approvals. Both workflows are currently disabled. See [CI/CD](docs/CI_CD.md), [signing/distribution](docs/APP_DISTRIBUTION.md), and [wireless connectivity](docs/BACKEND_CONNECTIVITY.md).
+
+## Contribution history
+
+Every team member should make reviewed commits from their own GitHub account on a feature branch and open a pull request. Do not rewrite author identities or create artificial history. See [the collaboration guide](docs/COLLABORATION.md) for the team workflow.

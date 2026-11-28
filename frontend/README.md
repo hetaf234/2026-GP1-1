@@ -6,11 +6,11 @@ Provide Misbar Android screens, authentication and HTTP/SSE clients.
 
 ## Contents
 
-`lib/screens/` holds account, allergy and label screens. `lib/features/dish_scan/` holds dish capture, progress, results and fixtures. `lib/services/` holds authentication, allergy state, endpoint validation and SSE transports. `lib/widgets/` contains shared UI. `test/` includes mock-based tests. `assets/images/` contains the unchanged logo. `android/` contains the Android platform code and Firebase client configuration.
+`lib/screens/` holds account, allergy and label screens. `lib/features/dish_scan/` holds dish capture, progress, results and fixtures. `lib/services/` holds authentication, allergy state, endpoint validation and SSE transports. `lib/widgets/` contains shared UI. `test/` includes mock-based tests. `assets/images/` contains the logo. `android/` contains the Android platform code and the expected locations for local Firebase client configuration.
 
 ## Important Files
 
-`lib/widgets/app_header.dart` is the header design source, including the appearance contract sent to native Android capture. `android/app/src/main/java/com/example/flutter_application_1/ImageCaptureActivity.java` uses that contract. `lib/services/label_scan_http_client.dart` uses a 660-second total deadline. `android/app/src/misbar2/google-services.json` registers the existing second-copy package.
+`lib/widgets/app_header.dart` is the header design source, including the appearance contract sent to native Android capture. `android/app/src/main/java/com/example/flutter_application_1/ImageCaptureActivity.java` uses that contract. `lib/services/label_scan_http_client.dart` implements the label-analysis SSE request. The local file `android/app/src/misbar2/google-services.json` registers the approved second-copy package when supplied by an authorized team member.
 
 ## How It Works
 
@@ -22,11 +22,20 @@ Change UI in screens/widgets; change API transport in services; update tests wit
 
 ## Dependencies
 
-The exact Flutter revision is recorded in deployment/policy.json. JDK 21 and Android SDK are required. The two google-services.json files are public Firebase client configuration, not service-account credentials. Firebase email/password sign-in is existing behavior.
+The exact Flutter revision is recorded in `../deployment/policy.json`. JDK 21 and Android SDK are required. Firebase email/password sign-in is existing behavior. The Firebase Android client files are intentionally not tracked in the current repository and must be supplied locally for Firebase-connected builds.
 
 ## Important Notes
 
 The deployed package is `com.example.flutter_application_1.misbar2`. Use the `misbar2` flavor and `MISBAR_SECOND_COPY=true` together. The approved second-copy build is debug-only; do not remove its release guard or introduce a new signing key. Preview builds use a separate package and memory-only identity/network blockers.
+
+## Firebase client configuration
+
+Obtain the approved Android client configuration from the project owner or the authorized Firebase console and place it at:
+
+- `android/app/google-services.json` for the base application.
+- `android/app/src/misbar2/google-services.json` for the `misbar2` flavor.
+
+These are Firebase Android client configuration files, not Firebase Admin service-account keys. Never commit service-account credentials, signing keys, or local cloud credentials.
 
 ## Run on Android Emulator
 

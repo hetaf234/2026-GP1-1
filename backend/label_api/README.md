@@ -6,7 +6,7 @@ Define authenticated profile/allergy operations and packaged-label scanning.
 
 ## Contents
 
-`app/` holds auth, models, safe logging/errors and services. `main.py` defines routes. `test_*.py` are mocked regressions. `allergen_matching_dataset_reviewed_rtl.csv` stays at its original relative path. `check_quality.py`, `download_model.py` and `user_metadata_migration.py` are historical/test helpers; they are not added to the runtime overlay unless explicitly mapped.
+`app/` holds authentication, models, safe logging/errors, and services. `main.py` defines routes. `test_*.py` contains mocked regression tests. `allergen_matching_dataset_reviewed_rtl.csv` stays at its original relative path. `user_metadata_migration.py` is a retained historical migration helper and is not part of routine startup or the runtime overlay.
 
 ## Important Files
 

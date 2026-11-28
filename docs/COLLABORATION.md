@@ -16,7 +16,7 @@ All workflow templates are currently disabled, so Misbar CI is not yet an active
 
 ## Human-owned Git workflow
 
-Each student makes a small feature branch, describes the user-visible result, tests the change, and personally commits/pushes using their own account. The following are human instructions, not commands executed by the agent:
+Each student makes a focused feature branch, describes the user-visible result, tests the change, and personally commits and pushes using their own GitHub account. Each contributor is responsible for reviewing and running the following commands:
 
 ```sh
 git switch main

@@ -26,4 +26,4 @@ Misbar CI is not yet active, so branch protection must not claim it has already 
 
 ## First publication
 
-The owner reviews the exact candidates and personally commits/pushes the existing local integration branch, without force-pushing or replacing main. Refresh and compare remote main before publication; stop if another change arrived. Review the staged diff before committing and keep all workflow filenames disabled. No agent-authored commit, push, PR, visibility change or cloud action is part of this review.
+The team reviews the exact publication candidates and uses normal feature branches and pull requests without force-pushing or replacing `main`. Refresh and compare remote `main` before publication, review every staged path, and keep all workflow filenames disabled until the corresponding controls are approved. Commits and pull requests must preserve the real identity and contribution of each student.
