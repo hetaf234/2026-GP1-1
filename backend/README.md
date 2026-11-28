@@ -11,14 +11,7 @@ The unified entry point is `deployment/serve.py` at the repository root. `deploy
 
 ## Setup and tests
 
-Follow [the setup guide](../docs/STUDENT_SETUP.md). From the repository root in Linux/WSL, with the backend test dependencies installed:
-
-```sh
-python deployment/validate_data.py
-python deployment/run_checks.py --backend
-```
-
-Tests use mocks. The combined runner and historical migration helper have Windows limitations.
+For the application setup, follow the [main README](../README.md#run-the-application). Backend dependency installation and mocked test commands are in [development checks](../docs/STUDENT_SETUP.md).
 
 ## Execution
 

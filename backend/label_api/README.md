@@ -18,10 +18,6 @@ For label images, Sightengine checks quality, Google Cloud Vision extracts text,
 
 ## Setup and tests
 
-Install dependencies using [the setup guide](../../docs/STUDENT_SETUP.md), then run from the repository root in Linux/WSL:
-
-```sh
-python deployment/run_checks.py --backend
-```
+For dependency installation and mocked test commands, see [development checks](../../docs/STUDENT_SETUP.md).
 
 The unified backend is started through `deployment/serve.py`; see [the runtime guide](../../deployment/README.md). Do not run the migration utility as a setup step or test it against live user data.

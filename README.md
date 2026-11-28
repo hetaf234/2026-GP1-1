@@ -22,15 +22,14 @@ The FastAPI backend performs analysis; Firebase Authentication manages sign-in, 
 
 ## Project structure
 
-| Path | Contents |
+| Directory | Contents |
 |---|---|
-| `frontend/` | Flutter application, Android integration, and tests |
-| `backend/label_api/` | Profile, allergy, and label-analysis services |
-| `backend/dish_pipeline/` | Dish inference source and model configuration |
-| `data/` | Dish reference data and approved hashes |
-| `deployment/` | Runtime assembly, checks, and release tooling |
-| `security_tests/` | Local Firestore Rules tests |
-| `docs/` | Setup, testing, and deployment guides |
+| `frontend/` | Flutter Android application |
+| `backend/` | Dish and label analysis services |
+| `data/` | Dish ingredients, allergens, and display names |
+| `deployment/` | Backend runtime and build tools |
+| `docs/` | Development checks |
+| `security_tests/` | Firestore Rules tests |
 | `.github/` | Pull-request template and disabled workflows |
 
 ## Technologies used
@@ -40,69 +39,150 @@ The FastAPI backend performs analysis; Firebase Authentication manages sign-in, 
 - **Authentication and storage:** Firebase Authentication manages sign-in; Cloud Firestore stores profiles and allergies.
 - **Cloud and analysis services:** Cloud Run hosts the backend; Google Cloud Vision reads label text, Sightengine checks image quality, and Claude analyzes dish ingredients.
 
-## Requirements
+## Run the application
 
-- Flutter 3.47.5 / Dart 3.13.4, Android Studio/Android SDK, and JDK 21.
-- Git; Python 3.14 with Linux/WSL for the complete backend test suite.
-- Google Cloud CLI and authorized backend access for live analysis.
+These instructions connect the Android app to the existing testing backend on Cloud Run. Internet access is required. You do not need to download models or start a local Python server.
 
-Firebase Android client files must be supplied by the team at the existing paths:
+Follow steps 1–4, then choose **either the emulator or the USB phone** in step 5.
 
-- `frontend/android/app/google-services.json`
-- `frontend/android/app/src/misbar2/google-services.json`
+### 1. Prepare the computer
 
-The backend's model weights, human-review records, and service credentials are supplied through its private runtime environment. They are not included in a source clone. Building the model-enabled backend requires Docker with Linux AMD64 support and authorized access to the private base image; see [the runtime guide](deployment/README.md).
+Install Git, Flutter **3.47.5 / Dart 3.13.4**, Android Studio with the Android SDK and Platform Tools (`adb`), JDK **21**, and Google Cloud CLI (`gcloud`). These are the toolchain versions recorded for this project.
 
-## Setup and run
+Check the tools in a terminal:
 
-Clone with LF line endings to preserve the approved file hashes:
+```sh
+git --version
+flutter doctor
+adb version
+gcloud --version
+```
+
+Resolve the Android toolchain issues reported by `flutter doctor`. If Android licenses are missing, run:
+
+```sh
+flutter doctor --android-licenses
+```
+
+If `adb` is not found, add the Android SDK's `platform-tools` directory to your PATH.
+
+You also need the team's Firebase Android client configuration files and a Google Cloud account with permission to invoke the testing service. Ask the project owner for these before continuing.
+
+### 2. Download the project
+
+Run from the directory where you want to keep the project. The command preserves the data files' original line endings on Windows as well as macOS/Linux.
 
 ```sh
 git clone --config core.autocrlf=false https://github.com/hetaf234/2026-GP1-1.git
 cd 2026-GP1-1
+git switch main
 ```
 
-Start an Android emulator and confirm the development environment with `flutter doctor`. Add the approved Firebase client files. In one terminal, authenticate Google Cloud CLI with an authorized account and keep this proxy running:
+The repository must be accessible to your GitHub account. All paths below are relative to this repository.
+
+### 3. Add Firebase configuration and dependencies
+
+Obtain the existing client files for Firebase project `misbar-ebea2` from the team and place them at:
+
+| File | Application |
+|---|---|
+| `frontend/android/app/google-services.json` | Base Android app |
+| `frontend/android/app/src/misbar2/google-services.json` | `com.example.flutter_application_1.misbar2` |
+
+Keep these paths and the existing app identity. Do not substitute a service-account key for an Android client file.
+
+From the repository root:
+
+```sh
+cd frontend
+flutter pub get
+```
+
+### 4. Connect the computer to the backend
+
+In **terminal 1**, sign in using the Google Cloud account that already has access:
+
+```sh
+gcloud auth login
+```
+
+Then start the proxy and **leave this terminal running**:
 
 ```sh
 gcloud run services proxy misbar-consolidated-test-20261101 --project=project-51f11627-cb56-4c1e-978 --region=us-central1 --port=8080
 ```
 
-In a second terminal, from the repository root, install the Flutter dependencies and launch the emulator app:
+The following steps use port **8080** throughout. The computer and its proxy must remain running while the app is used.
+
+### 5A. Run on an Android emulator
+
+1. Open Android Studio's Device Manager and start an Android emulator.
+2. Open **terminal 2** in the repository's `frontend/` directory.
+3. List the available Flutter devices:
 
 ```sh
-cd frontend
-flutter pub get
-flutter run --flavor misbar2 --dart-define=MISBAR_SECOND_COPY=true --dart-define=MISBAR_API_BASE_URL=http://10.0.2.2:8080
+flutter devices
 ```
 
-Sign in using an authorized testing account, select allergies, then choose Dish Scan or Label Scan. The emulator address `10.0.2.2` reaches the computer running the proxy.
-
-For a UI-only preview without Firebase configuration or live services, run from `frontend/`:
+Replace `EMULATOR_ID` below with the emulator ID from that list, then run:
 
 ```sh
-flutter run --target lib/main_dish_preview.dart --dart-define=MISBAR_DISH_PREVIEW=true --dart-define=MISBAR_API_BASE_URL=https://misbar-ui.invalid
+flutter run -d EMULATOR_ID --flavor misbar2 --dart-define=MISBAR_SECOND_COPY=true --dart-define=MISBAR_API_BASE_URL=http://10.0.2.2:8080
 ```
 
-The preview uses fictional data. See [the setup guide](docs/STUDENT_SETUP.md) for full prerequisites, device setup, and troubleshooting.
+The emulator uses `10.0.2.2` to reach the computer. No ADB reverse command is needed for this option.
 
-## Tests
+### 5B. Run on a physical Android phone using USB
 
-From `frontend/`, after `flutter pub get`, check the code and run the Flutter tests:
+1. Enable Developer options and USB debugging on the phone.
+2. Connect it to the computer with a data-capable USB cable.
+3. Unlock the phone and accept the USB debugging prompt.
+4. Open **terminal 2** in the repository's `frontend/` directory, then run:
 
 ```sh
-flutter analyze --no-pub
-flutter test --no-pub
+adb devices
+flutter devices
 ```
 
-For backend tests, create a Python environment, install dependencies, validate the data, and run the tests from the repository root in Linux/WSL:
+The phone must appear as `device` in ADB. Replace `DEVICE_SERIAL` in both commands below with its serial from the device list.
+
+Forward the phone's port to the computer's proxy:
 
 ```sh
-python3.14 -m venv .venv
-. .venv/bin/activate
-python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu -r deployment/test-requirements.txt -c deployment/requirements.lock.txt
-python deployment/validate_data.py
-python deployment/run_checks.py --backend
+adb -s DEVICE_SERIAL reverse tcp:8080 tcp:8080
 ```
 
-These backend tests use mocks rather than live analysis services. See [the security test guide](security_tests/README.md) for Firestore emulator checks.
+Build and run the application:
+
+```sh
+flutter run -d DEVICE_SERIAL --flavor misbar2 --dart-define=MISBAR_SECOND_COPY=true --dart-define=MISBAR_API_BASE_URL=http://127.0.0.1:8080
+```
+
+Keep the USB cable connected and terminal 1 running. Repeat the ADB reverse command after a phone restart or if the connection is lost.
+
+If this phone already has Misbar 2 installed, use the same signing key for a compatible update. A different computer may use a different debug key; resolve a signing mismatch with the owner before replacing the existing installation.
+
+### 6. Use Misbar
+
+After the app opens, create an account or sign in, save your allergies, and select Dish Scan or Label Scan. Capture or select a photo and confirm analysis. The `misbar2` build is a debug application.
+
+### Troubleshooting
+
+| Problem | What to check |
+|---|---|
+| A command is not found | Install the tool and add it to PATH; reopen the terminal. |
+| Firebase configuration is missing or the package does not match | Check both client-file paths in step 3 and obtain the matching files from the team. |
+| Proxy authentication or permission error | Sign in with the authorized Google Cloud account. It needs invocation access to the specified testing service. |
+| Port 8080 is already in use | Check for an existing proxy or another process using it. Use the same port in the proxy, app command, and USB forwarding. |
+| Phone shows `unauthorized` | Unlock it and accept the USB debugging prompt. |
+| Phone does not appear | Check USB debugging, the data cable, Android Platform Tools, and the device's USB driver on Windows. |
+| App cannot reach the backend | Keep the proxy running. Emulator: use `10.0.2.2:8080`. USB phone: use `127.0.0.1:8080` and repeat ADB reverse. |
+| Installation reports incompatible signatures | Use the signing key for the existing installation; do not uninstall it just to bypass the mismatch. |
+
+## Development checks
+
+Running the app through the existing backend does not require the backend test environment.
+
+For Flutter/backend tests and the optional offline UI preview, see [development checks](docs/STUDENT_SETUP.md). To build and run the backend itself, see [backend runtime](deployment/README.md); that separate workflow needs the private model image and server credentials.
+
+Automated deployment and APK distribution templates are disabled. Updating GitHub alone does not update the running backend or an installed app.

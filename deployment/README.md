@@ -18,7 +18,7 @@ The remaining scripts support model preparation, image builds, APK checks, signi
 
 ## Build and check the container
 
-Use Linux/WSL, Python test dependencies, and Docker with Linux AMD64 support. Access to the private base image pinned in `policy.json` is required. Preserve LF checkout bytes for the input hashes.
+Use Linux/WSL, the Python dependencies from [development checks](../docs/STUDENT_SETUP.md#backend-tests), and Docker with Linux AMD64 support. Access to the private base image pinned in `policy.json` is required. Preserve LF checkout bytes for the input hashes.
 
 From the repository root:
 
@@ -47,4 +47,4 @@ Live operation needs Firebase Admin, Vision, Sightengine, and Claude credentials
 
 Deployment and APK distribution flags are false in `policy.json`; workflow templates are disabled. The publishing guard requires private repository visibility, and Android jobs still need Firebase client inputs. Resolve these before activation.
 
-See [CI/CD](../docs/CI_CD.md), [APK distribution](../docs/APP_DISTRIBUTION.md), and [backend connectivity](../docs/BACKEND_CONNECTIVITY.md) for details.
+For running the application through the existing cloud backend, use the [main README](../README.md#run-the-application).

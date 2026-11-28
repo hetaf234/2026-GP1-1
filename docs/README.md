@@ -1,16 +1,11 @@
-# Project guides
+# Development documentation
 
-Use these guides for setup and the parts of the project that need additional configuration.
+For requirements and complete instructions to run Misbar on an emulator or a USB-connected Android phone, use the [main README](../README.md#run-the-application).
 
-| Guide | Contents |
+| Guide | Purpose |
 |---|---|
-| [Developer setup](STUDENT_SETUP.md) | Tools, Firebase configuration, emulator execution, and tests |
-| [Backend connectivity](BACKEND_CONNECTIVITY.md) | Proxy/ADB setup and proposed wireless access |
-| [Runtime assembly](../deployment/README.md) | Private model image, container checks, and server entry point |
-| [Branches](COLLABORATION.md) | Development branches, synchronization, and updates |
-| [CI/CD](CI_CD.md) | Disabled build/deployment plan |
-| [APK distribution](APP_DISTRIBUTION.md) | Signing and tester distribution plan |
-| [Repository access and runtime assets](PUBLIC_REPOSITORY_REVIEW.md) | External assets and publication settings |
-| [GitHub files](../.github/GITHUB_GUIDE.md) | Pull-request template and disabled workflows |
+| [Development checks](STUDENT_SETUP.md) | Flutter tests, backend tests, and optional offline UI preview |
+| [Backend runtime](../deployment/README.md) | Build the model-enabled backend and start its server |
+| [Firestore Rules tests](../security_tests/README.md) | Local security tests |
 
-Start with the [main README](../README.md) for the project overview and brief launch instructions. Server credentials, signing keys, and user records are not documentation inputs.
+The main README is the single application setup guide.
