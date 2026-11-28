@@ -9,13 +9,16 @@ from validate_data import ROOT, strict_json
 
 
 def validate():
-    required = ['Purpose', 'Contents', 'Important Files', 'How It Works', 'When to Modify', 'Dependencies', 'Important Notes']
     folders = ['frontend', 'backend', 'data', 'deployment', 'docs', '.github', '.github/workflows', 'security_tests']
+    documents = [ROOT / 'README.md']
     for folder in folders:
         filename = 'GITHUB_GUIDE.md' if folder == '.github' else 'README.md'
-        text = (ROOT / folder / filename).read_text(encoding='utf-8')
-        if not all('## ' + title in text for title in required):
-            raise ValueError('Incomplete folder documentation: ' + folder)
+        documents.append(ROOT / folder / filename)
+    for path in documents:
+        text = path.read_text(encoding='utf-8')
+        if not re.search(r'^#\s+\S', text, re.MULTILINE) or not any(
+                line.strip() and not line.lstrip().startswith('#') for line in text.splitlines()):
+            raise ValueError('Documentation needs a title and content: ' + str(path.relative_to(ROOT)))
     if any(path.is_file() and path.stem.casefold() == 'readme'
            for path in (ROOT / '.github').iterdir()):
         raise ValueError('Keep GitHub metadata in GITHUB_GUIDE.md so the root README is displayed.')

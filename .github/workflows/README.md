@@ -1,31 +1,15 @@
-# Inactive GitHub Actions templates
+# Automation templates
 
-## Purpose
+These templates are disabled and do not run on GitHub.
 
-Keep all automation inactive during preparation.
+| File | Intended purpose |
+|---|---|
+| `ci.yml.disabled` | Analyze code, run tests, and build an Android compatibility APK |
+| `backend-deploy.yml.disabled` | Build the backend image and update the testing service |
+| `android-distribution.yml.disabled` | Build, sign, upload, and distribute an APK in separate jobs |
 
-## Contents
+## Before activation
 
-The CI template defines pull-request/main tests, path-based skips, and an aggregate check. The backend template selects backend/data/deployment changes. Android build, signing/upload, and tester delivery are separate jobs. These describe intended behavior after activation. Signing requires the owner's approved private key.
+The Firebase-connected Android jobs need local `google-services.json` files that the current templates do not provide. The publishing guard also requires a private repository, so it cannot publish from a public repository as written.
 
-## Important Files
-
-ci.yml.disabled, backend-deploy.yml.disabled, android-distribution.yml.disabled. No active .yml or .yaml workflow exists in this preparation.
-
-## How It Works
-
-Activation requires owner action: select a template, review its pinned actions and permissions, satisfy policy.json and environment gates, then rename it. Publishing source alone must not activate deployments.
-
-## When to Modify
-
-Update paths if real source layout changes. Never use pull_request_target for untrusted code or grant contents: write to release jobs.
-
-## Dependencies
-
-Official GitHub Actions pins, WIF, protected main, protected environments and the local deployment helper scripts.
-
-## Important Notes
-
-The current disabled templates reject publishing from a feature branch and require protected main and a merged same-repository PR with a current-head approval. Their guards and WIF proposal also retain an earlier private-repository condition. This repository must remain Public; that condition is a known blocker to future deployment/distribution activation, not a reason to change visibility. See docs/PUBLIC_REPOSITORY_REVIEW.md. Initial group access/invitations are a distinct approval.
-
-The Firebase-connected Android build commands also need `google-services.json` inputs, which are ignored in the current tree. The templates do not provision those files. Resolve the reviewed build-input mechanism before enabling those jobs. See [the frontend guide](../../frontend/README.md) for the expected paths and [the publication review](../../docs/PUBLIC_REPOSITORY_REVIEW.md) for the publishing blockers.
+Activation requires working build inputs, cloud permissions, and the flags in `deployment/policy.json`. Merely renaming a template does not complete its setup. See [CI/CD](../../docs/CI_CD.md) and [APK distribution](../../docs/APP_DISTRIBUTION.md).

@@ -1,36 +1,26 @@
-# Container preparation and controlled release plans
+# Backend runtime and deployment tools
 
-## Purpose
+This directory assembles the backend's existing server layout, validates its inputs, and contains optional build/deployment scripts.
 
-Reproduce the approved backend layout and prepare guarded cloud/mobile automation.
+## Main files
 
-## Contents
+| File | Purpose |
+|---|---|
+| `serve.py` / `gateway.py` | Start the unified FastAPI backend and initialize models |
+| `source-map.json` | Map repository files to their runtime locations |
+| `approved-runtime.json` | Record base runtime asset identities |
+| `prepare_runtime.py` | Create `.local/runtime-context` and its Dockerfile |
+| `validate_data.py` / `run_checks.py` | Check data and run mocked tests |
+| `runtime_smoke.py` | Load both models without real images or provider calls |
+| `policy.json` | Runtime targets and disabled release flags |
 
-Approved runtime Python modules remain here for unchanged imports. source-map.json defines explicit runtime overlays; approved-runtime.json preserves file identities. policy.json holds disabled activation flags and target identities. cloudbuild.build-only.yaml builds/tests/pushes only; it never deploys. iam-plan.json and distribution-plan.json are plans, not applied resources. tools contains the pinned emulator CLI dependency lock.
+The remaining scripts support model preparation, image builds, APK checks, signing, and distribution. Their presence does not mean those processes are active.
 
-## Important Files
+## Build and check the container
 
-prepare_runtime.py generates .local/runtime-context. runtime_smoke.py verifies bundle integrity and loads both real local CPU models without an image or provider request. build_cloud.py submits a build only after approval. deploy_backend.py updates only the existing testing service. check_apk.py/sign_apk.py verify and preserve the existing Android identity. firebase_distribution.py separates upload from tester assignment.
+Use Linux/WSL, Python test dependencies, and Docker with Linux AMD64 support. Access to the private base image pinned in `policy.json` is required. Preserve LF checkout bytes for the input hashes.
 
-## How It Works
-
-The Docker overlay uses the private base pinned by digest, which must include model weights and human-review records. The checked-in Cloud Build recipe does not install packages or download model weights during the build. The disabled GitHub template proposes orchestration through Cloud Build; no second trigger is defined here. The deployer checks runtime configuration and IAM before and after an authorized image update.
-
-## When to Modify
-
-Change source-map only when runtime files genuinely change. Review policy, base digest, runtime manifests, IAM and workflow templates as security-sensitive changes. Do not activate, submit builds, upload APKs or grant permissions during this preparation phase.
-
-## Dependencies
-
-Docker with Linux AMD64 support, access to the private Artifact Registry base, and the Python dependencies installed as described in [the setup guide](../docs/STUDENT_SETUP.md). Future cloud submission also needs Google Cloud CLI, an existing approved source bucket, and suitable build/orchestrator identities. Android publication additionally needs the approved signing key, verified wireless connectivity, Firebase client build files, and a configured App Distribution app/group.
-
-## Important Notes
-
-allow_backend_deployment, allow_android_distribution, mobile_connectivity_verified and allow_tester_delivery are false. Scripts fail closed before cloud writes. Stable service targeting is rejected. Never put runtime credentials or the signing keystore in Git. Read docs/CI_CD.md and docs/APP_DISTRIBUTION.md before activation.
-
-## Local container verification
-
-Run from the repository root in a Linux/WSL shell with Docker available. Preserve LF checkout bytes: preparation verifies byte-level hashes of protected source and data. Pull/authentication access to the pinned private base must already be configured.
+From the repository root:
 
 ```sh
 python deployment/prepare_runtime.py
@@ -38,33 +28,23 @@ docker build --platform=linux/amd64 --network=none -t misbar-local:review .local
 cat deployment/runtime_smoke.py | docker run --rm -i --network=none --read-only --cpus=4 --memory=8g --tmpfs /tmp --entrypoint python misbar-local:review -B -
 ```
 
-Base identity and model dependencies are in policy.json and approved-runtime.json. This local workflow requires existing private-base read access, but no provider credentials. No command above pushes or deploys.
+The base image supplies model weights and required human-review records. These commands check runtime assembly and local model loading; they do not deploy a service or establish live API connectivity.
 
-## Runtime configuration
+## Server execution
 
-The checked-in deployment guard expects 4 vCPU, 8 GiB, concurrency 1, min 0/max 1 instances, a 600-second request timeout, private invocation, and a `/ready` startup probe. `serve.py` runs one worker. These are source-defined expectations, not a fresh inspection of the live service. Runtime secrets must be provided by authorized mounts/environment; the CI builder does not need provider secrets for model loading. Keep the previous revision and inspect the deployment receipt before an authorized rollback.
-
-## Server entry point and configuration
-
-Within the assembled Linux runtime, the unified server entry point is:
+Inside the configured container:
 
 ```sh
 cd /opt/misbar
 python -m deployment.serve
 ```
 
-This is an in-container command, not a command to run from an unconfigured source clone. The private base and approved runtime supply models, registry files, and server configuration. `deployment/gateway.py` defaults to the paths below:
+The server uses one worker and port `8080` by default. `MISBAR_DISH_ROOT` and `MISBAR_LABEL_ROOT` default to `/opt/misbar/dish` and `/opt/misbar/labels`. The label model and credential-file overrides are defined in `backend/label_api/app/constants.py`; Claude supports `ANTHROPIC_API_KEY`.
 
-| Setting | Purpose/default |
-|---|---|
-| `MISBAR_DISH_ROOT` | Dish runtime root, `/opt/misbar/dish` |
-| `MISBAR_LABEL_ROOT` | Label runtime root, `/opt/misbar/labels` |
-| `MISBAR_LABEL_MODEL_DIR` | Optional local label-model directory; otherwise uses the model-selection logic in `backend/label_api/app/constants.py` |
-| `MISBAR_CREDENTIALS_DIR` | Optional label credential directory; defaults to `credentials` under the label root |
-| `MISBAR_FIREBASE_CREDENTIALS` | Firebase Admin credential file override |
-| `MISBAR_VISION_CREDENTIALS` | Vision credential file override |
-| `MISBAR_SIGHTENGINE_CREDENTIALS` | Sightengine credential file override |
-| `ANTHROPIC_API_KEY` | Claude credential override; otherwise the dish credential loader checks the configured runtime files |
-| `PORT` | Unified HTTP port; default `8080` |
+Live operation needs Firebase Admin, Vision, Sightengine, and Claude credentials, supplied through the server environment or mounts. Do not place these credentials in Git.
 
-Do not print or commit credential values. A successful `runtime_smoke.py` run verifies local model loading and bundle integrity only. It does not start the live gateway or establish provider connectivity. The optional `benchmark_models.py` is a Unix-oriented synthetic CPU smoke/latency diagnostic for a prepared runtime, not a reproduction of food-recognition accuracy results.
+## Release status
+
+Deployment and APK distribution flags are false in `policy.json`; workflow templates are disabled. The publishing guard requires private repository visibility, and Android jobs still need Firebase client inputs. Resolve these before activation.
+
+See [CI/CD](../docs/CI_CD.md), [APK distribution](../docs/APP_DISTRIBUTION.md), and [backend connectivity](../docs/BACKEND_CONNECTIVITY.md) for details.

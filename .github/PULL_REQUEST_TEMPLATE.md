@@ -1,13 +1,9 @@
-## Problem and resulting behavior
+## Change
 
-Explain what triggers the change and what a user will see.
+Describe the problem and what this change does.
 
-## Scope and validation
+## Checks
 
-- Relevant tests and their results:
-- Dataset hashes/model artifacts affected (or unchanged):
-- API/authentication/signing changes (or unchanged):
-- Paid/live calls made (normally none):
-- Rollback approach:
+List the relevant tests and their results.
 
-Do not attach credentials, user records, raw auth tokens or private logs. One teammate other than the author must review. The owner performs publication and activation decisions.
+Do not include credentials, user records, or private logs.

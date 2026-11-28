@@ -9,7 +9,7 @@ Misbar is a Flutter Android application that helps users identify potential alle
 
 The FastAPI backend performs analysis; Firebase Authentication manages sign-in, and Firestore stores user profiles and allergies. Results indicate potential allergens and do not guarantee that a food is safe to eat.
 
-**Repository:** [hetaf234/2026-GP1-1](https://github.com/hetaf234/2026-GP1-1). Use `main` for the current source and instructions. Earlier development branches are described in [the collaboration guide](docs/COLLABORATION.md).
+**Repository:** [hetaf234/2026-GP1-1](https://github.com/hetaf234/2026-GP1-1). Use `main` for the current source and instructions. See [the branch guide](docs/COLLABORATION.md) for earlier versions.
 
 ## Team
 
@@ -30,7 +30,7 @@ The FastAPI backend performs analysis; Firebase Authentication manages sign-in, 
 | `data/` | Dish reference data and approved hashes |
 | `deployment/` | Runtime assembly, checks, and release tooling |
 | `security_tests/` | Local Firestore Rules tests |
-| `docs/` | Setup, collaboration, and deployment guides |
+| `docs/` | Setup, testing, and deployment guides |
 | `.github/` | Pull-request template and disabled workflows |
 
 ## Technologies used
