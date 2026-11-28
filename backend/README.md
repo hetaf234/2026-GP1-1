@@ -18,7 +18,7 @@ deployment/prepare_runtime.py copies explicit approved source paths into the ori
 
 ## When to Modify
 
-Edit API/service code and tests for backend changes. Changing model weights, thresholds, class identities, normalization approach or human-review authority needs separate approval. Existing-user migration has already completed; do not run the migration helper against production during CI or routine startup.
+Edit API/service code and tests for backend changes. Model weights, thresholds, class identities, normalization, and human-review authority require a reviewed model/data change. The migration helper is historical tooling; its execution against live data is not part of setup, CI, or startup. This source review does not establish whether a migration has completed on a live database.
 
 ## Dependencies
 
@@ -26,11 +26,27 @@ Pinned Python packages in deployment/requirements.lock.txt; frozen dish/label mo
 
 ## Important Notes
 
-The local unit runner denies external networking. Tests use synthetic users, fixture responses and temporary files. Do not call paid providers or live Firestore to make a test pass. Two test paths were adapted for the new monorepo layout; application behavior was preserved.
+The unit runner denies external networking and uses synthetic users, fixture responses, and temporary files. Use Linux/WSL for the complete suite; its socket guard and the migration helper have Windows limitations. Live provider calls and Firestore operations are not part of these mocked tests. Preserve LF checkout bytes for the approved hashes.
 
 ## Existing routes
 
-The checked-in `label_api/main.py` defines `/health`, `GET /users/me`, `POST /users/profile`, `GET/PUT /users/me/allergies`, `POST /scan/image`, `POST /scan/text`, and `GET /allergens` with their existing methods. deployment/gateway.py adds `/scan/dish` and `/ready`. Inspect the actual decorators or generated OpenAPI before changing contracts. `/scan/image` and `/scan/dish` support existing JSON and requested SSE responses. Label stages are Image Received, Extracting Text, Identifying Ingredients, and Checking Allergens.
+The routes below are defined by `label_api/main.py` and the gateway/dish router. Generated FastAPI documentation routes are additional framework routes.
+
+| Method | Path | Purpose | Firebase ID token |
+|---|---|---|---|
+| GET | `/` | API information | No |
+| GET | `/health` | Label component status | No |
+| GET | `/ready` | Gateway startup/model readiness | No |
+| GET | `/allergens` | Supported allergen categories | No |
+| GET | `/users/me` | Current profile | Required |
+| POST | `/users/profile` | Create/update own profile | Required |
+| GET | `/users/me/allergies` | Read saved allergies | Required |
+| PUT | `/users/me/allergies` | Save allergies | Required |
+| POST | `/scan/image` | Analyze a label image | Required |
+| POST | `/scan/text` | Analyze supplied label text | Required |
+| POST | `/scan/dish` | Analyze a prepared dish image | Required |
+
+The token column describes application authentication. IAM-private Cloud Run adds a separate invocation requirement, including for routes without a Firebase token. `/scan/image` and `/scan/dish` support JSON and requested SSE responses. Label milestones are Image Received, Extracting Text, Identifying Ingredients, and Checking Allergens.
 
 ```sh
 python deployment/run_checks.py --backend
@@ -39,3 +55,7 @@ python deployment/prepare_runtime.py
 ```
 
 These commands run from the repository root. They do not initialize a live service, provision resources or submit images.
+
+## Model-enabled execution
+
+Use [the runtime guide](../deployment/README.md) to assemble the existing `/opt/misbar` layout. `deployment/serve.py` starts the unified gateway in the configured runtime with one Uvicorn worker. Running `label_api/main.py` alone is not the unified dish/label gateway. Live operation needs the private models, human-review registry, service credentials, and authorized external APIs. The application frontend normally reaches the team's existing backend through the documented proxy; see [the setup guide](../docs/STUDENT_SETUP.md).

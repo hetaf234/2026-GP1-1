@@ -1,42 +1,52 @@
-# Four-student collaboration
+# Team collaboration and Git history
 
-## Current verified repository
+## Repository and branches
 
-The owner confirmed hetaf234/2026-GP1-1. At initial inspection it was public, with one initial commit, only README.md, a single main branch and no protection. The connected owner has admin permission. The integration connector cannot enumerate collaborators or read detailed branch-protection administration; those are not assumed verified. The account's subscription plan was not available through that connection.
+The official repository is [hetaf234/2026-GP1-1](https://github.com/hetaf234/2026-GP1-1). Use `main` for the current source and submission documentation.
 
-This preparation is on a separate local prepare/misbar2-local-integration branch. Existing main history and author identities are retained. No commits, pushes, PRs, invitations or remote settings changes were performed. The original working copy and its unrelated remote are outside this integration.
+| Branch | Role |
+|---|---|
+| `main` | Current project source and documentation |
+| `fix/consistent-connection-error` | Earlier connection-error work already merged into `main` |
+| `prepare/misbar2-local-integration` | Earlier integration work; its remaining changes have equivalent commits in `main` |
 
-## Owner decisions before publication
+This comparison was checked on 28 November 2026. Older branches retain earlier files and instructions. They should not replace the current `main` tree or automatically restore outdated data.
 
-Keep this repository Public for the graduation-project committee, as explicitly required by the owner. Review all publication candidates before the first push; do not include private artifacts simply because they exist locally. GitHub documents branch protection for public repositories on Free. Confirm the exact environment-review features and settings before relying on them; no settings were changed by this preparation. [GitHub protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches).
+## Team contributions
 
-The owner supplies and approves the other three GitHub usernames. Do not guess them. Give only the necessary write access for feature branches; students do not need admin/IAM access. Require one approving review by someone other than the author, dismiss stale approvals, require conversation resolution and the Misbar CI check, apply protections to administrators, disallow force pushes/deletions, and prevent direct main pushes. Add code owners only after the actual reviewers are approved. No protection has been applied by this preparation.
+The project team is Hetaf Almazroa, Bodur Albarqi, Joud BinFaris, and Deyma Alseghayir. The root README lists their student IDs. Listing names does not establish their contributions in Git history.
 
-All workflow templates are currently disabled, so Misbar CI is not yet an active required check. The owner can publish the reviewed integration branch first for human review. Activation of test-only CI and the later required-check setting need separate review; a missing check must not be represented as passing. Cloud/mobile publishing remains disabled until the public-repository incompatibility described in PUBLIC_REPOSITORY_REVIEW.md is resolved.
+At the 28 November 2026 review, commits on `main` had author identities `hetaf234` and `Bodur2005`. Contributions from all four students are not yet demonstrated by that history. Each member should commit real work they perform or jointly author, using their own correct Git identity. GitHub account association also depends on the commit email being associated with the contributor's account. Do not change old authors or manufacture commits.
 
-## Human-owned Git workflow
+## Feature workflow
 
-Each student makes a focused feature branch, describes the user-visible result, tests the change, and personally commits and pushes using their own GitHub account. Each contributor is responsible for reviewing and running the following commands:
+Start with a clean checkout. Use a focused branch for a real change, run the relevant checks, and review the exact staged files. These commands are examples for team members:
 
 ```sh
 git switch main
 git pull --ff-only
 git switch -c feature/short-description
-# Edit and run relevant tests.
+# Make the change and run the relevant checks.
 git status
 git diff
-# Review every staged path; never add credentials or generated outputs.
 git add <reviewed-source-files>
+git diff --cached
 git commit -m "Describe the resulting behavior"
 git push -u origin feature/short-description
 ```
 
-Open the PR manually in GitHub against main. Include the test evidence, data/artifact changes and rollback notes. Another student reviews it. The owner or an authorized reviewer performs the merge only after required checks/reviews pass. Never enable a bot to author commits or auto-push fixes. No workflow here has contents: write permission.
+Open a pull request against `main`, describe the change and validation, and request review from another member. Confirm each contributor's Git name and email before their commit; use only their real identity. Credentials, generated outputs, model weights, and user records must stay outside commits.
+
+## Access and review settings
+
+Keep the repository accessible to the supervisor and examination committee. Team write access is a separate permission. The owner should confirm the actual team usernames and current access in GitHub settings.
+
+Recommended branch rules include review by someone other than the author, resolution of comments, and restrictions on force pushes and branch deletion. Current administrative settings have not been verified by this source review. All three workflow templates are disabled, so `Misbar CI` is not an active check. Activate and verify test CI before relying on it as a required status check. Cloud publishing has additional blockers in [PUBLIC_REPOSITORY_REVIEW.md](PUBLIC_REPOSITORY_REVIEW.md).
 
 ## Receiving changes and conflicts
 
-Use `git fetch origin` to inspect reviewed remote changes. Keep local work on its feature branch and do not reset or overwrite uncommitted work. If main can fast-forward safely, use `git pull --ff-only`. For a conflict, keep a backup, coordinate with the file owner, inspect both versions in the editor, resolve the actual behavior, rerun affected tests and have a human make the reviewed resolution commit. Do not discard a teammate's changes, force-push main, rewrite authors/history, or auto-resolve data/model conflicts. Approved hashes must be reconciled deliberately, not chosen just because one side is newer.
+Fetch and inspect changes before integrating them. Use fast-forward updates where possible. Preserve uncommitted work and coordinate conflicts with the affected file's author. Resolve behavior deliberately, rerun checks, and review the result before committing. Do not force-push `main` or choose dataset hashes without reviewing the data.
 
-## Initial integration review
+## Backup and publication
 
-The existing remote contains only README.md. All new project paths are additions; the root README is the only existing file being expanded. A copy of the initial repository history and the approved source backup are retained outside Git. If remote main changes before the owner publishes, inspect the fresh diff and integrate manually; do not replace main blindly.
+The owner retains an independent local backup of the source and Git history from before cleanup. It is outside this repository and is not updated during documentation work. Changes are published to the official repository without replacing its history. Publishing source does not deploy Cloud Run, change Firebase settings, or distribute an APK.

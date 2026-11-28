@@ -24,6 +24,12 @@ Routine frontend or profile work should not modify this folder. Frozen model/con
 
 Pinned private base model artifacts, torch/torchvision, NumPy/SciPy and the existing Claude/quality integrations.
 
+Dependencies are declared in `../../deployment/requirements.txt` with constraints in `../../deployment/requirements.lock.txt`. See [the runtime assembly guide](../../deployment/README.md) for model-loading checks; this source directory alone does not supply trained weights or human-review records.
+
 ## Important Notes
 
 Do not open reserved OOD Final Test, retrain models or compute accuracy from folder names. Human reviews are permanent authority for offline evaluation and never overwrite model predictions. Keep dataset and approach versions separate. Model binaries and private review records must not be committed.
+
+## Processing stages
+
+`src/dish_identifier/pipeline.py` coordinates image validation, Sightengine quality checks, a Claude food gate, frozen DINOv2 classification and nonlinear OOD detection, reference ingredient retrieval, Claude ingredient extraction, source fusion, and name normalization. The gateway then matches structured allergens to the user's saved allergies. Prompts and schemas under `src/dish_identifier/assets/` are runtime inputs. Model-loading smoke checks do not measure classification accuracy or analyze real food images.

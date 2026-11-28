@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Test the already deployed policy without writing to production.
+Test the checked-in `firestore.rules` snapshot against a local demo emulator. Passing these tests does not verify which rules are deployed to a live Firebase project.
 
 ## Contents
 
@@ -22,11 +22,13 @@ Add a regression when a rule is intentionally changed through a separately appro
 
 ## Dependencies
 
-JDK 21, the pinned Firebase CLI under deployment/tools, Python requests and the local Firestore emulator.
+JDK 21, Node.js 24 (the CI template's version), npm, the pinned Firebase CLI under `deployment/tools`, Python `requests`, and the local Firestore emulator. Install the backend test requirements first and keep the Python environment active.
 
 ## Important Notes
 
 Emulator fixture writes are temporary. They must never be redirected to misbar-ebea2 or any real project.
+
+Run from the repository root in a Linux/WSL shell. The Firebase CLI manages `FIRESTORE_EMULATOR_HOST` for the child test process:
 
 ```sh
 npm ci --prefix deployment/tools --ignore-scripts --no-audit --no-fund

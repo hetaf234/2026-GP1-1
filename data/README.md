@@ -36,3 +36,5 @@ Display map: ce5b003edf76403d17494d5dfa3811c7bce3c93fa5ca47445136ed449a1c7606
 ```
 
 Run `python deployment/validate_data.py` from the root. A mismatch stops preparation. Model weights, user documents and experimental dataset copies do not belong in this folder.
+
+On Windows, use the LF-preserving clone command in [the setup guide](../docs/STUDENT_SETUP.md). CRLF conversion changes SHA-256 even when JSON values remain equivalent. Do not replace the approved hash merely to accept an automatically converted file. Preserve original source and recipe evidence in the ingredient records when making reviewed data changes.

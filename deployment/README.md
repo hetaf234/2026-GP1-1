@@ -14,7 +14,7 @@ prepare_runtime.py generates .local/runtime-context. runtime_smoke.py verifies b
 
 ## How It Works
 
-The Docker overlay uses the approved private base by digest, including model weights and required human authority. It never installs packages or downloads weights during a cloud build. GitHub orchestrates Cloud Build; there is no duplicate Cloud Build trigger. Runtime service secrets/IAM/resources are preserved and compared around an image update.
+The Docker overlay uses the private base pinned by digest, which must include model weights and human-review records. The checked-in Cloud Build recipe does not install packages or download model weights during the build. The disabled GitHub template proposes orchestration through Cloud Build; no second trigger is defined here. The deployer checks runtime configuration and IAM before and after an authorized image update.
 
 ## When to Modify
 
@@ -22,13 +22,15 @@ Change source-map only when runtime files genuinely change. Review policy, base 
 
 ## Dependencies
 
-Docker with AMD64 support; the private Artifact Registry base; Python 3.14; Google Cloud SDK for future approved submission; an existing approved source bucket and dedicated build/orchestrator identities. Android publication additionally needs the existing key, verified wireless connectivity and a configured App Distribution app/group.
+Docker with Linux AMD64 support, access to the private Artifact Registry base, and the Python dependencies installed as described in [the setup guide](../docs/STUDENT_SETUP.md). Future cloud submission also needs Google Cloud CLI, an existing approved source bucket, and suitable build/orchestrator identities. Android publication additionally needs the approved signing key, verified wireless connectivity, Firebase client build files, and a configured App Distribution app/group.
 
 ## Important Notes
 
 allow_backend_deployment, allow_android_distribution, mobile_connectivity_verified and allow_tester_delivery are false. Scripts fail closed before cloud writes. Stable service targeting is rejected. Never put runtime credentials or the signing keystore in Git. Read docs/CI_CD.md and docs/APP_DISTRIBUTION.md before activation.
 
 ## Local container verification
+
+Run from the repository root in a Linux/WSL shell with Docker available. Preserve LF checkout bytes: preparation verifies byte-level hashes of protected source and data. Pull/authentication access to the pinned private base must already be configured.
 
 ```sh
 python deployment/prepare_runtime.py
@@ -40,4 +42,29 @@ Base identity and model dependencies are in policy.json and approved-runtime.jso
 
 ## Runtime configuration
 
-The existing testing service uses 4 vCPU, 8 GiB, one worker, concurrency 1, min 0/max 1, a 600-second request timeout and /ready startup probe. Secret Manager supplies Firebase, Vision, Sightengine and Claude secrets through existing mounts/references. The CI builder must not receive those runtime secrets. For backend rollback, keep the previous revision and use the reviewed image-update receipt's rollback command only after owner approval.
+The checked-in deployment guard expects 4 vCPU, 8 GiB, concurrency 1, min 0/max 1 instances, a 600-second request timeout, private invocation, and a `/ready` startup probe. `serve.py` runs one worker. These are source-defined expectations, not a fresh inspection of the live service. Runtime secrets must be provided by authorized mounts/environment; the CI builder does not need provider secrets for model loading. Keep the previous revision and inspect the deployment receipt before an authorized rollback.
+
+## Server entry point and configuration
+
+Within the assembled Linux runtime, the unified server entry point is:
+
+```sh
+cd /opt/misbar
+python -m deployment.serve
+```
+
+This is an in-container command, not a command to run from an unconfigured source clone. The private base and approved runtime supply models, registry files, and server configuration. `deployment/gateway.py` defaults to the paths below:
+
+| Setting | Purpose/default |
+|---|---|
+| `MISBAR_DISH_ROOT` | Dish runtime root, `/opt/misbar/dish` |
+| `MISBAR_LABEL_ROOT` | Label runtime root, `/opt/misbar/labels` |
+| `MISBAR_LABEL_MODEL_DIR` | Optional local label-model directory; otherwise uses the model-selection logic in `backend/label_api/app/constants.py` |
+| `MISBAR_CREDENTIALS_DIR` | Optional label credential directory; defaults to `credentials` under the label root |
+| `MISBAR_FIREBASE_CREDENTIALS` | Firebase Admin credential file override |
+| `MISBAR_VISION_CREDENTIALS` | Vision credential file override |
+| `MISBAR_SIGHTENGINE_CREDENTIALS` | Sightengine credential file override |
+| `ANTHROPIC_API_KEY` | Claude credential override; otherwise the dish credential loader checks the configured runtime files |
+| `PORT` | Unified HTTP port; default `8080` |
+
+Do not print or commit credential values. A successful `runtime_smoke.py` run verifies local model loading and bundle integrity only. It does not start the live gateway or establish provider connectivity. The optional `benchmark_models.py` is a Unix-oriented synthetic CPU smoke/latency diagnostic for a prepared runtime, not a reproduction of food-recognition accuracy results.

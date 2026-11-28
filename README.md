@@ -71,31 +71,28 @@ Read [the student setup guide](docs/STUDENT_SETUP.md) first. On Windows, preserv
 git clone https://github.com/hetaf234/2026-GP1-1.git
 
 # Windows PowerShell
-git -c core.autocrlf=false clone https://github.com/hetaf234/2026-GP1-1.git
+git clone --config core.autocrlf=false https://github.com/hetaf234/2026-GP1-1.git
 ```
 
-Enter the cloned repository, then create the Python environment using the commands for your operating system:
+Enter the cloned repository. Use Linux/WSL for the complete backend suite:
 
 ```sh
 cd 2026-GP1-1
 ```
 
 ```sh
-# Linux/macOS
+# Linux/WSL
 python3.14 -m venv .venv
 . .venv/bin/activate
-
-# Windows PowerShell
-py -3.14 -m venv .venv
-.\.venv\Scripts\Activate.ps1
 ```
 
-Then install and run the credential-free checks:
+Install and run the credential-free checks in the Linux/WSL environment (Bash is needed for preparation validation):
 
 ```sh
 python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu -r deployment/test-requirements.txt -c deployment/requirements.lock.txt
 python deployment/validate_data.py
 python deployment/secret_scan.py
+python deployment/validate_preparation.py
 python deployment/run_checks.py --backend
 ```
 
@@ -124,7 +121,7 @@ For the Firebase-connected Android Emulator workflow, add the approved Firebase 
 
 `Flutter → Firebase ID token → FastAPI → Firestore saved allergies → dish or label pipeline → personalized result`.
 
-The intended backend path is reviewed feature PR → protected main → GitHub orchestration → Cloud Build tests/build/model checks → private Artifact Registry → testing service image update. There is no second automatic Cloud Build trigger. Android tests/build, signing/upload, and tester delivery are separate jobs and approvals. Both workflows are currently disabled. See [CI/CD](docs/CI_CD.md), [signing/distribution](docs/APP_DISTRIBUTION.md), and [wireless connectivity](docs/BACKEND_CONNECTIVITY.md).
+The planned backend path is reviewed feature PR → protected main → GitHub orchestration → Cloud Build tests/build/model checks → private Artifact Registry → testing service image update. This repository defines no second independent Cloud Build trigger. Android build, signing/upload, and tester delivery use separate jobs. All three workflow templates are disabled. Firebase-connected build inputs and publishing guards require review before activation. See [CI/CD](docs/CI_CD.md), [signing/distribution](docs/APP_DISTRIBUTION.md), and [wireless connectivity](docs/BACKEND_CONNECTIVITY.md).
 
 ## Contribution history
 

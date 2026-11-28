@@ -1,35 +1,46 @@
-# Local preparation status
+# Project readiness status
 
-## Prepared
+Status reviewed on 28 November 2026. This page records repository readiness and remaining dependencies; it is not a live cloud-status monitor.
 
-- Independent local integration branch from the existing hetaf234/2026-GP1-1 initial history; original worktree/other remote untouched.
-- Approved Flutter Android source and header fix, unchanged application/signing identity.
-- Backend source extracted and hash-verified against the approved deployed image.
-- Latest two JSON files with approved hashes and original runtime paths preserved by explicit source mapping.
-- Folder READMEs, student collaboration/setup, CI/CD, signing/distribution, and wireless design documents.
-- Pinned private model base, model/data integrity checks, local mock tests, emulator security tests and AMD64 model-loading smoke.
-- Three inactive workflow templates, keyless WIF/IAM plans, fail-closed upload/deploy gates and separate tester-delivery approval.
-- Candidate secret/artifact scan, unchanged public client Firebase build config, and excluded private keys/models/user data.
+## Available in the repository
 
-## Not performed
+- Flutter Android source, native capture integration, and mocked widget/unit tests.
+- FastAPI profile, allergy, label-analysis, and dish-analysis integration source.
+- Dish inference source, prompts, schemas, class metadata, and frozen configuration.
+- Dish reference data, the label matching CSV, and approved SHA-256 identities.
+- Explicit runtime source mapping preserving `/opt/misbar/labels`, `/opt/misbar/dish`, and `/opt/misbar/deployment`.
+- Setup, collaboration, connectivity, security, and release documentation.
+- Three disabled GitHub Actions templates, model-loading checks, release guards, and proposed IAM/distribution settings.
 
-No commit, push, Git merge/tag, remote branch/PR/release, author-identity change, repository visibility/protection change, collaborator/tester invitation, IAM grant, WIF/service-account/bucket provisioning, Cloud Build submission, Cloud Run deployment, Firebase APK upload, signing-key change or Firestore/Auth/rules change. No real image/paid analysis was requested.
+The project is already published on `main`. Earlier integration and error-screen branches remain available. Their changes are represented in `main`; see [COLLABORATION.md](COLLABORATION.md).
 
-## Open owner decisions (separate approvals)
+## Local validation and limits
 
-1. Review local files and control initial commits/pushes yourself.
-2. Keep the repository Public for committee review, review the public publication candidates, and separately apply main protection. Adapt the currently disabled private-only deployment guards/WIF plan in a future approved implementation before activation. Collaborator enumeration/detailed protection administration requires additional authorized read access or owner console review; do not infer the team list.
-3. Provide/approve team GitHub usernames and separately approve collaborator permissions.
-4. Review proposed dedicated build/orchestrator/distributor identities, WIF numeric conditions, staging bucket/API needs and each scoped IAM grant.
-5. Separately approve backend workflow activation and the first testing-service deployment.
-6. Review App Distribution Get started state (groups read returned 404), approve the private group/tester emails and signing-key secret handling.
-7. Separately approve a wireless security design and verify it end to end before enabling APK upload.
-8. Separately approve upload and later tester release access/invitations.
+The source review found valid Python syntax, JSON, XML, YAML, and local documentation links. The current-source secret scan and a scan of reachable Git-history blobs found no matches for the private-key and token patterns checked. Historical Firebase Android client configurations remain in Git history; these are client configuration, not Firebase Admin credentials. Pattern scans do not guarantee that every possible secret is absent.
 
-This preparation does not claim a live CI/CD or USB-free App Distribution rollout. The current approved Cloud Run revisions remain the reference. All publication stays under the owner's direct control.
+On Windows, 111 non-migration backend tests and 46 deployment tests passed when run directly. The backend suite has 23 additional migration tests; 16 fail on Windows at a Unix-specific directory operation. The combined runner also blocks a local socket used by Windows event loops. Automatic line-ending conversion changes byte-level dataset hashes; new Windows clones should preserve LF bytes as described in [STUDENT_SETUP.md](STUDENT_SETUP.md).
 
-## Verified access limits
+Flutter analysis/widget tests, the Firestore emulator suite, and private-image model-loading checks were not rerun during this review. Their tooling and authorized runtime assets are required for those checks. No real images or paid scan providers were used during this review.
 
-The repository was Public and main reported unprotected during the earlier preparation inspection. The owner explicitly requires it to remain Public. The connected owner had administrative permission, but the GitHub integration could not enumerate collaborators or read detailed branch protection. The browser's access-settings page required owner reconfirmation; no verification message was sent and no settings were changed. The account's paid plan is unverified. Check protected-environment reviewer availability and apply public-repository branch protection separately before activation. If the necessary approval controls are unavailable, keep automated publishing disabled and decide the manual release process separately. The final public review is local only and does not refresh remote settings.
+## External configuration required
 
-Creating a signing-key secret may require enabling Secret Manager and appropriate billing in the Firebase project. Secret storage/access, Cloud Build, Artifact Registry storage, runner usage and a future wireless relay may incur charges. No such resource, API activation or paid build was created by this preparation.
+- Approved Firebase Android client files at the locations in [../frontend/README.md](../frontend/README.md); the current tree excludes them.
+- Authorized private Artifact Registry access for the model-enabled base image, weights, and human-review registry.
+- Authorized Firebase Admin, Vision, Sightengine, and Claude configuration for live analysis.
+- Cloud Run invocation access for the documented development proxy.
+
+Source publication grants none of these permissions automatically.
+
+## Remaining submission work
+
+All four students are named in the README, but the reviewed `main` history shows author identities for Hetaf and Bodur only. Real contributions from Joud and Deyma still need to be demonstrated in Git history. Preserve existing history and correct author identities.
+
+Confirm the supervisor and committee can access the repository. For a live demonstration, arrange authorized backend access and the approved Firebase client files. A source clone alone cannot perform model-enabled analysis.
+
+## Automation and distribution
+
+All checked-in release flags remain false, all workflow files end in `.yml.disabled`, and no wireless mobile API URL is configured in `deployment/policy.json`. The publishing guard and WIF proposal still require private repository visibility, which conflicts with this public repository. Resolve this in a separate implementation before activating automation.
+
+Firebase-connected Android jobs also need a reviewed mechanism to supply the ignored client configuration; the current templates do not provision it.
+
+The repository review and documentation updates did not deploy a service, change Firebase data/rules, grant IAM, create cloud resources, sign/upload an APK, or invite testers. Existing cloud deployments and current permissions were not re-audited. [CI_CD.md](CI_CD.md), [APP_DISTRIBUTION.md](APP_DISTRIBUTION.md), and [BACKEND_CONNECTIVITY.md](BACKEND_CONNECTIVITY.md) describe remaining work.

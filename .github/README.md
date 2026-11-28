@@ -18,7 +18,7 @@ Files ending in .yml.disabled are not GitHub workflows. The owner must explicitl
 
 ## When to Modify
 
-Edit templates and PR guidance in reviewed changes. Do not add remote collaborators, activate workflows or create PRs on the owner’s behalf.
+Edit templates and PR guidance in reviewed changes. Repository access, branch protection, and workflow activation are separate administrative decisions; editing this directory does not apply them.
 
 ## Dependencies
 
@@ -27,4 +27,6 @@ The existing hetaf234/2026-GP1-1 repository, future branch protection and approv
 ## Important Notes
 
 The workflow templates are intentionally disabled and do not run on GitHub. Activating CI, backend deployment, Android distribution, repository protection, or cloud identity requires a separate reviewed team decision. Documentation-only changes must not trigger deployment.
+
+Before enabling a Firebase-connected Android build job, arrange the approved local client configuration through a reviewed build-input mechanism. The files are ignored by Git and the current templates do not provision them. Publishing jobs also retain the private-visibility blocker described in [the repository review](../docs/PUBLIC_REPOSITORY_REVIEW.md).
 

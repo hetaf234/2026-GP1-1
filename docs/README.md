@@ -6,11 +6,17 @@ Provide implementation-matched setup, collaboration and release guidance.
 
 ## Contents
 
-`STUDENT_SETUP.md` covers local dependencies and Android Emulator. `COLLABORATION.md` covers branches/reviews and safe conflict resolution. `CI_CD.md` covers build/deploy identities and activation gates. `APP_DISTRIBUTION.md` covers signing, upload, tester access and Android rollback. `BACKEND_CONNECTIVITY.md` explains the current USB/proxy dependency and a separate security proposal. `PREPARATION_STATUS.md` lists what is prepared and what remains unapproved. `PUBLIC_REPOSITORY_REVIEW.md` records the Public requirement, publication boundaries and remaining private-only automation incompatibility.
+- [STUDENT_SETUP.md](STUDENT_SETUP.md): prerequisites, clone, checks, Firebase setup, and emulator execution.
+- [COLLABORATION.md](COLLABORATION.md): actual branches, contribution-history status, and team review workflow.
+- [CI_CD.md](CI_CD.md): disabled build/deploy design and activation blockers.
+- [APP_DISTRIBUTION.md](APP_DISTRIBUTION.md): recorded signing identity and proposed tester distribution.
+- [BACKEND_CONNECTIVITY.md](BACKEND_CONNECTIVITY.md): development proxy/ADB paths and proposed wireless access.
+- [PREPARATION_STATUS.md](PREPARATION_STATUS.md): repository readiness, validation limits, and outstanding work.
+- [PUBLIC_REPOSITORY_REVIEW.md](PUBLIC_REPOSITORY_REVIEW.md): publication boundaries and external runtime dependencies.
 
 ## Important Files
 
-Read PREPARATION_STATUS.md before publishing, BACKEND_CONNECTIVITY.md before claiming USB-free operation, and CI_CD.md before enabling any cloud automation.
+Start with `STUDENT_SETUP.md` for development and `PREPARATION_STATUS.md` for readiness. Review `BACKEND_CONNECTIVITY.md` before a device demonstration and `CI_CD.md` before enabling automation.
 
 ## How It Works
 
