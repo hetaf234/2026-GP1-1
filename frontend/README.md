@@ -13,6 +13,6 @@ The mobile app handles sign-in, allergy selection, image capture, scan progress,
 
 Follow the [main README](../README.md#run-the-application) for all requirements, Firebase client files, and complete emulator/USB phone instructions.
 
-For tests and the offline UI preview, see [development checks](../docs/STUDENT_SETUP.md).
+For tests and the offline UI preview, see [development checks](../README.md#development-checks).
 
 The `misbar2` package is `com.example.flutter_application_1.misbar2` and supports debug builds only.
