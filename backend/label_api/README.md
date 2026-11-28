@@ -18,6 +18,4 @@ For label images, Sightengine checks quality, Google Cloud Vision extracts text,
 
 ## Setup and tests
 
-For dependency installation and mocked test commands, see [development checks](../../docs/README.md).
-
 The unified backend is started through `deployment/serve.py`; see [the runtime guide](../../deployment/README.md). Do not run the migration utility as a setup step or test it against live user data.

@@ -18,7 +18,7 @@ The remaining scripts support model preparation, image builds, APK checks, signi
 
 ## Build and check the container
 
-Use Linux/WSL, the Python dependencies from [development checks](../docs/README.md#backend-tests), and Docker with Linux AMD64 support. Access to the private base image pinned in `policy.json` is required. Preserve LF checkout bytes for the input hashes.
+Use Linux/WSL, Python 3.14, and Docker with Linux AMD64 support. From the repository root, install the Python dependencies with `python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu -r deployment/test-requirements.txt -c deployment/requirements.lock.txt`. Access to the private base image pinned in `policy.json` is required. Preserve LF checkout bytes for the input hashes.
 
 From the repository root:
 

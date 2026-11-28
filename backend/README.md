@@ -11,7 +11,7 @@ The unified entry point is `deployment/serve.py` at the repository root. `deploy
 
 ## Setup and tests
 
-For the application setup, follow the [main README](../README.md#run-the-application). Backend dependency installation and mocked test commands are in [development checks](../docs/README.md).
+For the application setup, follow the [main README](../README.md#run-the-application).
 
 ## Execution
 

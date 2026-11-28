@@ -28,7 +28,6 @@ The FastAPI backend performs analysis; Firebase Authentication manages sign-in, 
 | `backend/` | Dish and label analysis services |
 | `data/` | Dish ingredients, allergens, and display names |
 | `deployment/` | Backend runtime and build tools |
-| `docs/` | Optional development checks and UI preview |
 | `security_tests/` | Firestore Rules tests |
 | `.github/` | Pull-request template and disabled workflows |
 
@@ -181,4 +180,4 @@ After the app opens, create an account or sign in, save your allergies, and sele
 
 ## Additional documentation
 
-Tests, the optional offline UI preview, and backend build requirements are in [development checks](docs/README.md). These are separate from the application setup above.
+For building and running the backend itself, see [backend runtime](deployment/README.md).
