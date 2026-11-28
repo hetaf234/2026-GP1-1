@@ -12,9 +12,13 @@ def validate():
     required = ['Purpose', 'Contents', 'Important Files', 'How It Works', 'When to Modify', 'Dependencies', 'Important Notes']
     folders = ['frontend', 'backend', 'data', 'deployment', 'docs', '.github', '.github/workflows', 'security_tests']
     for folder in folders:
-        text = (ROOT / folder / 'README.md').read_text()
+        filename = 'GITHUB_GUIDE.md' if folder == '.github' else 'README.md'
+        text = (ROOT / folder / filename).read_text(encoding='utf-8')
         if not all('## ' + title in text for title in required):
             raise ValueError('Incomplete folder documentation: ' + folder)
+    if any(path.is_file() and path.stem.casefold() == 'readme'
+           for path in (ROOT / '.github').iterdir()):
+        raise ValueError('Keep GitHub metadata in GITHUB_GUIDE.md so the root README is displayed.')
     pins = strict_json(ROOT / 'deployment/action-pins.json')
     workflows = ROOT / '.github/workflows'
     if list(workflows.glob('*.yml')) or list(workflows.glob('*.yaml')):
@@ -46,7 +50,7 @@ def validate():
     for flag in ['allow_backend_deployment', 'allow_android_distribution', 'allow_tester_delivery', 'mobile_connectivity_verified']:
         if policy[flag] is not False:
             raise ValueError('Remote activation remains unapproved: ' + flag)
-    return {'folder_readmes': len(folders), 'inactive_workflows': 3,
+    return {'folder_readmes': len(folders) - 1, 'github_guide': True, 'inactive_workflows': 3,
             'action_commit_pins': True, 'embedded_shell_syntax': True,
             'cloud_activation_flags': 'all disabled'}
 

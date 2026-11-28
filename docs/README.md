@@ -13,6 +13,7 @@ Provide implementation-matched setup, collaboration and release guidance.
 - [BACKEND_CONNECTIVITY.md](BACKEND_CONNECTIVITY.md): development proxy/ADB paths and proposed wireless access.
 - [PREPARATION_STATUS.md](PREPARATION_STATUS.md): repository readiness, validation limits, and outstanding work.
 - [PUBLIC_REPOSITORY_REVIEW.md](PUBLIC_REPOSITORY_REVIEW.md): publication boundaries and external runtime dependencies.
+- [GitHub guide](../.github/GITHUB_GUIDE.md): pull-request guidance and disabled workflow metadata.
 
 ## Important Files
 

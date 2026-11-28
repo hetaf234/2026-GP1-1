@@ -1,5 +1,7 @@
 # GitHub collaboration metadata
 
+For the project overview and launch instructions, see the [main README](../README.md).
+
 ## Purpose
 
 Prepare review guidance and inactive workflow templates for this repository only.
